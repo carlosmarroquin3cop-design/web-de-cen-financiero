@@ -1,0 +1,286 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║           📊 EJEMPLO PRÁCTICO: FLUJO COMPLETO DEL SISTEMA                      ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+🎬 ESCENARIO: Usuario ejecuta la descarga
+════════════════════════════════════════════════════════════════════════════════
+
+El usuario abre el navegador en http://localhost:5000 y ve:
+
+┌─────────────────────────────────────────────────────────────┐
+│      Automatización Cen financiero  HISTÓRICOS              │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  📅 Seleccione el rango de fechas que desea descargar       │
+│     ▼ [Seleccionar rango] ▾                                 │
+│         • Enero a Julio                                      │
+│         • Agosto a Diciembre                                 │
+│                                                             │
+│  📂 ¿En qué módulo serán las descargas?                     │
+│     ▼ [Seleccionar módulo] ▾                                │
+│         • Recibidos                                          │
+│         • Emitidos                                           │
+│                                                             │
+│     [ Iniciar descarga ⬇️ ]   [ Detener ⏹️ (deshabilitado) ] │
+└─────────────────────────────────────────────────────────────┘
+
+
+🔄 PASO A PASO: Simulación Completa
+════════════════════════════════════════════════════════════════════════════════
+
+PASO 1: Usuario selecciona "Enero a Julio"
+────────────────────────────────────────────
+❌ JavaScript valida
+   Estado: "fechas-text" = "Enero a Julio"
+   Estado: "modulo-text" = "Seleccionar módulo" (aún no)
+   → Acción: Espera que se seleccione módulo
+
+
+PASO 2: Usuario selecciona "Recibidos"
+───────────────────────────────────────
+❌ JavaScript valida
+   Estado: "fechas-text" = "Enero a Julio"
+   Estado: "modulo-text" = "Recibidos"
+   → Acción: Ambos campos tienen valor, botón listo
+
+
+PASO 3: Usuario presiona "Iniciar descarga"
+─────────────────────────────────────────
+✅ JavaScript valida (ambos campos llenos)
+
+✅ Conversión de valores:
+   "Enero a Julio" → "ENERO_JULIO"
+   "Recibidos" → "recibidos"
+
+✅ Deshabilita botones:
+   start-btn → disabled = true
+   stop-btn → disabled = false
+
+✅ POST a /api/ejecutar:
+   {
+     "rango_meses": "ENERO_JULIO",
+     "modulo": "recibidos"
+   }
+
+✅ UI muestra: "🚀 Iniciando descarga para Recibidos (Enero a Julio)..."
+
+
+PASO 4: app.py RECIBE la solicitud POST
+────────────────────────────────────────
+✅ Validación en app.py:
+   - rango_meses en ["AGOSTO_DICIEMBRE", "ENERO_JULIO"] ✓
+   - modulo en ["emitidos", "recibidos"] ✓
+
+✅ Actualiza estado_ejecucion:
+   {
+     "en_ejecucion": true,
+     "modulo": "recibidos",
+     "rango": "ENERO_JULIO",
+     "progreso": "Iniciando recibidos...",
+     "error": null
+   }
+
+✅ Retorna JSON de confirmación:
+   {
+     "estado": "iniciado",
+     "modulo": "recibidos",
+     "rango": "ENERO_JULIO",
+     "mensaje": "Iniciando descarga para recibidos (ENERO_JULIO)"
+   }
+
+
+PASO 5: app.py EJECUTA en thread separado _ejecutar_modulo()
+───────────────────────────────────────────────────────────
+✅ Actualiza RANGO_MESES:
+   config_global.RANGO_MESES = "ENERO_JULIO"
+
+✅ Calcula fechas automáticamente:
+   meses_config = MESES_DISPONIBLES["ENERO_JULIO"]
+   meses = [1, 2, 3, 4, 5, 6, 7]
+   primer_mes = 1, ultimo_mes = 7
+   fecha_inicial = datetime(2021, 1, 1) = "01/01/2021"
+   fecha_final = datetime(2021, 8, 1) - 1 día = "31/07/2021"
+
+✅ Actualiza config_global dinámicamente:
+   FECHAS_DEFECTO["recibidos"] = {
+     "fecha_inicial": "01/01/2021",
+     "fecha_final": "31/07/2021"
+   }
+
+✅ Logs en terminal:
+   [CONFIG] Rango de meses actualizado a: ENERO_JULIO
+   [CONFIG] Fechas calculadas: {'fecha_inicial': '01/01/2021', 'fecha_final': '31/07/2021'}
+   [CONFIG] Fechas del módulo 'recibidos' actualizadas:
+            Inicio: 01/01/2021
+            Final:  31/07/2021
+   [EXEC] Iniciando main.py de recibidos
+
+
+PASO 6: main.py DE RECIBIDOS se ejecuta
+────────────────────────────────────────
+✅ import config_global (ya actualizado)
+
+✅ Obtiene fechas dinámicamente:
+   MODULO_ACTUAL = "recibidos"
+   fechas_config = obtener_fechas_modulo("recibidos")
+   → {"fecha_inicial": "01/01/2021", "fecha_final": "31/07/2021"}
+
+✅ Crea datetime con fechas nuevas:
+   fecha_inicial = datetime.strptime("01/01/2021", "%d/%m/%Y")
+   fecha_final = datetime.strptime("31/07/2021", "%d/%m/%Y")
+
+✅ Inicia el proceso de descarga normalmente:
+   while fecha_actual <= fecha_final:
+       # Descargar, guardar logs, etc.
+       # TODO funciona igual que antes, solo con nuevas fechas
+
+
+PASO 7: MONITOREO en tiempo real
+──────────────────────────────────
+✅ JavaScript consulta /api/status cada 2 segundos:
+   GET /api/status
+   
+   Respuesta:
+   {
+     "en_ejecucion": true,
+     "modulo": "recibidos",
+     "rango": "ENERO_JULIO",
+     "progreso": "Ejecutando recibidos...",
+     "error": null
+   }
+
+✅ UI muestra progreso:
+   "🔄 Ejecutando recibidos..."
+
+
+PASO 8: Main.py termina exitosamente
+─────────────────────────────────────
+✅ Log en main.py:
+   Descarga finalizada ✅
+
+✅ app.py detecta returncode = 0:
+   estado_ejecucion["progreso"] = "✅ recibidos completado exitosamente"
+   estado_ejecucion["en_ejecucion"] = false
+
+✅ UI:
+   - stop-btn → disabled = true
+   - start-btn → disabled = false
+   - Toast: "✅ Ejecución completada exitosamente"
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+🔍 VERIFICACIÓN EN TERMINAL
+════════════════════════════════════════════════════════════════════════════════
+
+Terminal verá algo como:
+
+  🚀 Servidor Flask - Automatización CEN Financiero
+  ================================================================
+  📍 Abre tu navegador en: http://localhost:5000
+  ================================================================
+
+  [CONFIG] Rango de meses actualizado a: ENERO_JULIO
+  [CONFIG] Fechas calculadas: {'fecha_inicial': '01/01/2021', 'fecha_final': '31/07/2021'}
+  [CONFIG] Fechas del módulo 'recibidos' actualizadas:
+           Inicio: 01/01/2021
+           Final:  31/07/2021
+  [EXEC] Iniciando main.py de recibidos
+  
+  ← (logs de main.py de recibidos)
+  
+  [SUCCESS] recibidos ejecutado correctamente
+  [DONE] Ejecución finalizada
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+📂 ARCHIVOS MODIFICADOS DURANTE LA EJECUCIÓN
+════════════════════════════════════════════════════════════════════════════════
+
+Dentro de recibidos/:
+  ├─ downloads/
+  │  └─ 2021/
+  │     └─ Enero/...
+  │        Febrero/...
+  │        ...
+  │        Julio/          ← Nuevas carpetas creadas (enero-julio)
+  │
+  └─ data/progress/
+     └─ progressHistoricos2021.json  ← Actualizado con progreso
+
+config_global.py (EN MEMORIA, no archivos):
+  ├─ RANGO_MESES = "ENERO_JULIO"      ← Solo en memoria durante ejecución
+  └─ FECHAS_DEFECTO["recibidos"] = {...} ← Solo en memoria
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+🎯 COMPROBACIÓN DE FECHAS
+════════════════════════════════════════════════════════════════════════════════
+
+Dentro de recibidos/downloads/2021/ deberías ver:
+
+✅ ENERO_JULIO creado:
+   Enero/
+   Febrero/
+   Marzo/
+   Abril/
+   Mayo/
+   Junio/
+   Julio/
+
+❌ NO verás:
+   Agosto/
+   Septiembre/
+   Octubre/
+   Noviembre/
+   Diciembre/
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+⚡ SEGUNDO INTENTO: Mismo usuario selecciona "Agosto a Diciembre" + "Emitidos"
+════════════════════════════════════════════════════════════════════════════════
+
+Presiona "Iniciar descarga" nuevamente:
+
+✅ POST a /api/ejecutar:
+   {
+     "rango_meses": "AGOSTO_DICIEMBRE",  ← DISTINTO
+     "modulo": "emitidos"                ← DISTINTO
+   }
+
+✅ app.py detecta:
+   - Nuevo rango: AGOSTO_DICIEMBRE
+   - Nuevo módulo: emitidos
+   - Calcula fechas: 01/08/2021 - 31/12/2021
+
+✅ config_global se actualiza:
+   - RANGO_MESES = "AGOSTO_DICIEMBRE"
+   - FECHAS_DEFECTO["emitidos"] = {"01/08/2021", "31/12/2021"}
+
+✅ main.py de emitidos usa:
+   - Tipo filtro: EMISION
+   - Fechas: Agosto a Diciembre
+   - Guarda en: emitidos/downloads/
+
+✅ Resultado: Otra descarga completamente independiente
+
+
+════════════════════════════════════════════════════════════════════════════════
+
+✨ PUNTO CLAVE: CADA EJECUCIÓN ES INDEPENDIENTE
+════════════════════════════════════════════════════════════════════════════════
+
+Primera ejecución: ENERO_JULIO + recibidos
+  ✅ Guarda en recibidos/downloads/2021/Enero-Julio/
+
+Segunda ejecución: AGOSTO_DICIEMBRE + emitidos
+  ✅ Guarda en emitidos/downloads/2021/Agosto-Diciembre/
+
+Ambas usan la MISMA config_global.py pero CON VALORES DIFERENTES
+calculados AUTOMÁTICAMENTE según lo que el usuario selecciona.
+
+¡SIN TENER QUE EDITAR NADA MANUALMENTE! ✅

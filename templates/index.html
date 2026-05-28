@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automatización Cen Financiero Históricos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div class="card">
+        <!-- HEADER -->
+        <div class="card-header">
+          <span class="header-text">Automatización Cen financiero</span>
+          <span class="header-highlight">Históricos</span>
+        </div>
+
+        <!-- BODY -->
+        <div class="card-body">
+          <!-- COLUMNA IZQUIERDA: Rango de fechas -->
+          <div class="section">
+            <div class="section-label">
+              <span class="icon">📅</span>
+              Seleccione el rango de fechas que desea descargar
+            </div>
+
+            <div class="dropdown-wrapper" id="fechas-wrapper">
+              <button
+                class="dropdown-btn"
+                id="fechas-btn"
+                onclick="toggleDropdown('fechas')"
+              >
+                <span class="btn-text" id="fechas-text">Seleccionar rango</span>
+                <span class="arrow" id="fechas-arrow">▾</span>
+              </button>
+              <ul class="dropdown-list" id="fechas-list">
+                <li
+                  class="dropdown-item"
+                  onclick="selectOption('fechas', 'Enero a Julio')"
+                >
+                  <span class="dot"></span> Enero a Julio
+                </li>
+                <li
+                  class="dropdown-item"
+                  onclick="selectOption('fechas', 'Agosto a Diciembre')"
+                >
+                  <span class="dot"></span> Agosto a Diciembre
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+
+          <!-- DIVISOR -->
+          <div class="divider"></div>
+
+          <!-- COLUMNA DERECHA: Módulo -->
+          <div class="section">
+            <div class="section-label">
+              <span class="icon">📂</span>
+              ¿En qué módulo serán las descargas?
+            </div>
+
+            <div class="dropdown-wrapper" id="modulo-wrapper">
+              <button
+                class="dropdown-btn"
+                id="modulo-btn"
+                onclick="toggleDropdown('modulo')"
+              >
+                <span class="btn-text" id="modulo-text"
+                  >Seleccionar módulo</span
+                >
+                <span class="arrow" id="modulo-arrow">▾</span>
+              </button>
+              <ul class="dropdown-list" id="modulo-list">
+                <li
+                  class="dropdown-item"
+                  onclick="selectOption('modulo', 'Recibidos')"
+                >
+                  <span class="dot dot-recibidos"></span> Recibidos
+                </li>
+                <li
+                  class="dropdown-item"
+                  onclick="selectOption('modulo', 'Emitidos')"
+                >
+                  <span class="dot dot-emitidos"></span> Emitidos
+                </li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- FOOTER / BOTÓN ACCIÓN -->
+        <div class="card-footer">
+          <button class="action-btn" id="start-btn" onclick="iniciarDescarga()">
+            <span>Iniciar descarga</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+          </button>
+          <button class="stop-btn" id="stop-btn" onclick="detenerDescarga()" disabled>
+            <span>Detener</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- TOAST -->
+      <div class="toast" id="toast"></div>
+    </div>
+
+    <script>
+      function toggleDropdown(id) {
+        const list = document.getElementById(id + "-list");
+        const arrow = document.getElementById(id + "-arrow");
+        const wrapper = document.getElementById(id + "-wrapper");
+        const isOpen = list.classList.contains("open");
+
+        // Cierra todos
+        document
+          .querySelectorAll(".dropdown-list")
+          .forEach((l) => l.classList.remove("open"));
+        document
+          .querySelectorAll(".arrow")
+          .forEach((a) => a.classList.remove("rotated"));
+        document
+          .querySelectorAll(".dropdown-wrapper")
+          .forEach((w) => w.classList.remove("active"));
+
+        if (!isOpen) {
+          list.classList.add("open");
+          arrow.classList.add("rotated");
+          wrapper.classList.add("active");
+        }
+      }
+
+      function selectOption(id, value) {
+        const text = document.getElementById(id + "-text");
+        const list = document.getElementById(id + "-list");
+        const arrow = document.getElementById(id + "-arrow");
+        const wrapper = document.getElementById(id + "-wrapper");
+        const btn = document.getElementById(id + "-btn");
+
+        text.textContent = value;
+        text.classList.add("selected");
+        btn.classList.add("has-value");
+        list.classList.remove("open");
+        arrow.classList.remove("rotated");
+        wrapper.classList.remove("active");
+
+        // Marca el item seleccionado
+        list.querySelectorAll(".dropdown-item").forEach((item) => {
+          item.classList.toggle(
+            "active-item",
+            item.textContent.trim() === value,
+          );
+        });
+      }
+
+      function iniciarDescarga() {
+        const fechasText = document.getElementById("fechas-text").textContent;
+        const moduloText = document.getElementById("modulo-text").textContent;
+
+        if (fechasText === "Seleccionar rango" || moduloText === "Seleccionar módulo") {
+          showToast(
+            "⚠️ Por favor selecciona el rango de fechas y el módulo.",
+            "warn",
+          );
+          return;
+        }
+
+        // Convertir valores visuales a valores de API
+        const rango_meses = fechasText === "Enero a Julio" ? "ENERO_JULIO" : "AGOSTO_DICIEMBRE";
+        const modulo = moduloText === "Emitidos" ? "emitidos" : "recibidos";
+
+        // Deshabilitar botón de inicio y habilitar de parada
+        document.getElementById("start-btn").disabled = true;
+        document.getElementById("stop-btn").disabled = false;
+
+        // Mostrar estado inicial
+        showToast(
+          `🚀 Iniciando descarga para ${moduloText} (${fechasText})...`,
+          "ok",
+        );
+
+        // Enviar solicitud al servidor Flask
+        fetch("/api/ejecutar", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            rango_meses: rango_meses,
+            modulo: modulo,
+          }),
+        })
+          .then((response) => response.json())
+          .then((data) => {
+            if (data.error) {
+              showToast(`❌ Error: ${data.error}`, "error");
+              document.getElementById("start-btn").disabled = false;
+              document.getElementById("stop-btn").disabled = true;
+            } else {
+              showToast(`✅ ${data.mensaje}`, "ok");
+              // Comenzar a monitorear el estado
+              monitorearEjecucion();
+            }
+          })
+          .catch((error) => {
+            showToast(`❌ Error de conexión: ${error}`, "error");
+            document.getElementById("start-btn").disabled = false;
+            document.getElementById("stop-btn").disabled = true;
+          });
+      }
+
+      function monitorearEjecucion() {
+        // Verificar estado cada 2 segundos
+        const intervalo = setInterval(() => {
+          fetch("/api/status")
+            .then((response) => response.json())
+            .then((data) => {
+              // Actualizar UI con el progreso
+              showToast(data.progreso, data.error ? "error" : "ok");
+
+              // Si terminó la ejecución
+              if (!data.en_ejecucion) {
+                clearInterval(intervalo);
+                document.getElementById("start-btn").disabled = false;
+                document.getElementById("stop-btn").disabled = true;
+
+                if (data.error) {
+                  showToast(
+                    `❌ Ejecución completada con error: ${data.error}`,
+                    "error",
+                  );
+                } else {
+                  showToast(
+                    `✅ Ejecución completada exitosamente`,
+                    "ok",
+                  );
+                }
+              }
+            })
+            .catch((error) => {
+              console.error("Error monitoreando:", error);
+              clearInterval(intervalo);
+            });
+        }, 2000);
+      }
+
+      function detenerDescarga() {
+        document.getElementById("start-btn").disabled = false;
+        document.getElementById("stop-btn").disabled = true;
+        showToast("🛑 Automatización detenida.", "warn");
+      }
+
+      function showToast(msg, type) {
+        const toast = document.getElementById("toast");
+        toast.textContent = msg;
+        toast.className = "toast show " + type;
+        setTimeout(() => (toast.className = "toast"), 3000);
+      }
+
+      // Cerrar dropdown al hacer clic fuera
+      document.addEventListener("click", function (e) {
+        if (!e.target.closest(".dropdown-wrapper")) {
+          document
+            .querySelectorAll(".dropdown-list")
+            .forEach((l) => l.classList.remove("open"));
+          document
+            .querySelectorAll(".arrow")
+            .forEach((a) => a.classList.remove("rotated"));
+          document
+            .querySelectorAll(".dropdown-wrapper")
+            .forEach((w) => w.classList.remove("active"));
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+{
+    "generado_en": "2026-05-19T13:51:52.844523",
+    "resumen": {
+        "fechas": 1,
+        "ids_revisados": 236,
+        "ids_sin_archivos": 1,
+        "ids_incompletos": 2
+    },
+    "fechas": [
+        {
+            "fecha": "01/08/2021",
+            "carpeta_revisada": "C:\\Users\\cmarroquin\\Documents\\CENHistoricos orden\\downloads\\2021\\Agosto\\01",
+            "carpeta_pdf": "C:\\Users\\cmarroquin\\Documents\\CENHistoricos orden\\downloads\\2021\\Agosto\\01\\PDF",
+            "carpeta_xml": "C:\\Users\\cmarroquin\\Documents\\CENHistoricos orden\\downloads\\2021\\Agosto\\01\\XML",
+            "ids_revisados": 236,
+            "ids_sin_archivos": [
+                "CR529340"
+            ],
+            "ids_incompletos": [
+                {
+                    "id": "BQ2478350",
+                    "pdf": "FALTA",
+                    "xml": "OK"
+                },
+                {
+                    "id": "FEAM46",
+                    "pdf": "FALTA",
+                    "xml": "OK"
+                }
+            ]
+        }
+    ]
+}
