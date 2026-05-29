@@ -1,6 +1,7 @@
 from core.imports import *
 
 from core.modales import *
+from config.settings import DOWNLOADS_EMITIDOS
 
 from services.file_service import (
     _is_temporary_download,
@@ -401,7 +402,7 @@ def procesar_tabla_actual(driver, fecha, progreso):
                         pass
 
                     # Esperar y procesar descargas
-                    carpeta_descargas = os.path.join(os.path.expanduser('~'), 'Downloads')
+                    carpeta_descargas = DOWNLOADS_EMITIDOS
                     descarga_inicio = time.time()
 
                     rutas_encontradas = _wait_for_downloaded_files(

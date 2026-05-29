@@ -83689,3 +83689,182 @@ Stacktrace:
 2026-05-28 16:20:39,733 - INFO - Mes actual detectado: Agosto 2021
 2026-05-28 16:20:39,734 - INFO - Mes Agosto detectado
 2026-05-28 16:20:39,858 - INFO - dateEnd listo para 31/08/2021
+2026-05-29 08:42:24,202 - INFO - Archivo progress.json no existe, creando nuevo
+2026-05-29 08:42:24,209 - INFO - ====== WebDriver manager ======
+2026-05-29 08:42:25,657 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 08:42:31,227 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 08:42:32,178 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 08:42:37,901 - INFO - WebDriver version 148.0.7778.178 selected
+2026-05-29 08:42:37,913 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-05-29 08:42:37,913 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/win32/chromedriver-win32.zip
+2026-05-29 08:42:41,924 - INFO - Driver downloading response is 200
+2026-05-29 08:42:44,409 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 08:42:51,101 - INFO - Driver has been saved in cache [C:\Users\cmarroquin\.wdm\drivers\chromedriver\win64\148.0.7778.178]
+2026-05-29 08:42:56,477 - INFO - Chrome configurado para descargar en: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\Descargas Recibidos
+2026-05-29 08:42:56,487 - INFO - Iniciando carga de la pagina...
+2026-05-29 08:43:20,329 - WARNING - No se pudo completar el formulario de login (quizás ya estás dentro): Message: stale element reference: stale element not found
+  (Session info: chrome=148.0.7778.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7cb593+105d3]
+	chromedriver!GetHandleVerifier [0x7cb6c4+10704]
+	chromedriver!(No symbol) [0x5d1ea0]
+	chromedriver!(No symbol) [0x5e43f2]
+	chromedriver!(No symbol) [0x5e34bc]
+	chromedriver!(No symbol) [0x5d93d9]
+	chromedriver!(No symbol) [0x5d7862]
+	chromedriver!(No symbol) [0x5dad4a]
+	chromedriver!(No symbol) [0x5dadd8]
+	chromedriver!(No symbol) [0x61cf52]
+	chromedriver!(No symbol) [0x6122ef]
+	chromedriver!(No symbol) [0x63d77c]
+	chromedriver!(No symbol) [0x611da4]
+	chromedriver!(No symbol) [0x63d944]
+	chromedriver!(No symbol) [0x65a936]
+	chromedriver!(No symbol) [0x63d516]
+	chromedriver!(No symbol) [0x6108e9]
+	chromedriver!(No symbol) [0x6116a4]
+	chromedriver!GetHandleVerifier [0xa53014+298054]
+	chromedriver!GetHandleVerifier [0xa4e603+293643]
+	chromedriver!GetHandleVerifier [0xa6ea05+2b3a45]
+	chromedriver!GetHandleVerifier [0x7e54e8+2a528]
+	chromedriver!GetHandleVerifier [0x7ecd1d+31d5d]
+	chromedriver!GetHandleVerifier [0x7d3e68+18ea8]
+	chromedriver!GetHandleVerifier [0x7d4015+19055]
+	chromedriver!GetHandleVerifier [0x7bd65f+269f]
+	KERNEL32!BaseThreadInitThunk [0x769e5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77c1d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77c1d7c1+231]
+
+2026-05-29 08:43:20,330 - INFO - Intentando acceder a los menús de Comprobantes...
+2026-05-29 08:43:23,712 - INFO - Navegación a la sección de historicos exitosa.
+2026-05-29 08:43:23,713 - INFO - Inicio de sesion exitoso..
+2026-05-29 08:43:23,865 - INFO - Filtro de RECEPCION aplicado...
+2026-05-29 08:43:24,965 - ERROR - No se pudo seleccionar los filtros...: Message: element not interactable: Element is not currently visible and may not be manipulated
+  (Session info: chrome=148.0.7778.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7cb593+105d3]
+	chromedriver!GetHandleVerifier [0x7cb6c4+10704]
+	chromedriver!(No symbol) [0x5d1ea0]
+	chromedriver!(No symbol) [0x5d8c1e]
+	chromedriver!(No symbol) [0x5dad4a]
+	chromedriver!(No symbol) [0x5dadd8]
+	chromedriver!(No symbol) [0x61e94d]
+	chromedriver!(No symbol) [0x612de4]
+	chromedriver!(No symbol) [0x63d77c]
+	chromedriver!(No symbol) [0x611da4]
+	chromedriver!(No symbol) [0x63d944]
+	chromedriver!(No symbol) [0x65a936]
+	chromedriver!(No symbol) [0x63d516]
+	chromedriver!(No symbol) [0x6108e9]
+	chromedriver!(No symbol) [0x6116a4]
+	chromedriver!GetHandleVerifier [0xa53014+298054]
+	chromedriver!GetHandleVerifier [0xa4e603+293643]
+	chromedriver!GetHandleVerifier [0xa6ea05+2b3a45]
+	chromedriver!GetHandleVerifier [0x7e54e8+2a528]
+	chromedriver!GetHandleVerifier [0x7ecd1d+31d5d]
+	chromedriver!GetHandleVerifier [0x7d3e68+18ea8]
+	chromedriver!GetHandleVerifier [0x7d4015+19055]
+	chromedriver!GetHandleVerifier [0x7bd65f+269f]
+	KERNEL32!BaseThreadInitThunk [0x769e5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77c1d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77c1d7c1+231]
+
+2026-05-29 08:43:24,967 - INFO - Iniciando proceso para fecha 01/01/2021
+2026-05-29 08:43:25,102 - INFO - Calendario dateFrom abierto
+2026-05-29 08:43:27,248 - INFO - Anio detectado: 2023
+2026-05-29 08:43:30,719 - INFO - dateFrom listo para 01/01/2021
+2026-05-29 08:43:30,857 - INFO - Calendario dateEnd abierto
+2026-05-29 08:43:31,901 - INFO - Mes actual detectado: Abril 2021
+2026-05-29 08:43:33,220 - INFO - Mes actual detectado: Marzo 2021
+2026-05-29 08:43:34,563 - INFO - Mes actual detectado: Febrero 2021
+2026-05-29 08:43:35,889 - INFO - Mes actual detectado: Enero 2021
+2026-05-29 08:43:35,890 - INFO - Mes Enero detectado
+2026-05-29 08:43:35,987 - INFO - dateEnd listo para 01/01/2021
+2026-05-29 08:43:42,988 - INFO - Buscando botón 'Realizar búsqueda'...
+2026-05-29 08:43:44,159 - INFO - ✓ Botón 'Realizar búsqueda' clickeado exitosamente
+2026-05-29 08:43:47,185 - INFO - ✓ Datos cargados - Tabla lista para procesar
+2026-05-29 08:43:49,186 - INFO - Iniciando procesamiento de pagina 1 para 01/01/2021
+2026-05-29 08:43:49,206 - INFO - Filas detectadas en pagina 1: 1. Procesando hasta fila 1.
+2026-05-29 08:43:49,207 - INFO - Iniciando descarga para fila 1
+2026-05-29 08:43:59,544 - ERROR - No se encontro el boton de descarga..: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7cb593+105d3]
+	chromedriver!GetHandleVerifier [0x7cb6c4+10704]
+	chromedriver!(No symbol) [0x5d1ea0]
+	chromedriver!(No symbol) [0x61b28a]
+	chromedriver!(No symbol) [0x61b52b]
+	chromedriver!(No symbol) [0x65d052]
+	chromedriver!(No symbol) [0x63d7c4]
+	chromedriver!(No symbol) [0x65a936]
+	chromedriver!(No symbol) [0x63d516]
+	chromedriver!(No symbol) [0x6108e9]
+	chromedriver!(No symbol) [0x6116a4]
+	chromedriver!GetHandleVerifier [0xa53014+298054]
+	chromedriver!GetHandleVerifier [0xa4e603+293643]
+	chromedriver!GetHandleVerifier [0xa6ea05+2b3a45]
+	chromedriver!GetHandleVerifier [0x7e54e8+2a528]
+	chromedriver!GetHandleVerifier [0x7ecd1d+31d5d]
+	chromedriver!GetHandleVerifier [0x7d3e68+18ea8]
+	chromedriver!GetHandleVerifier [0x7d4015+19055]
+	chromedriver!GetHandleVerifier [0x7bd65f+269f]
+	KERNEL32!BaseThreadInitThunk [0x769e5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77c1d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77c1d7c1+231]
+
+2026-05-29 08:43:59,544 - WARNING - No se pudo procesar la fila 1. Cerrando error y continuando con la siguiente fila.
+2026-05-29 08:43:59,572 - INFO - No se encontro mensaje de error con contenido.
+2026-05-29 08:44:08,390 - INFO - Conectado a Google Sheet correctamente
+2026-05-29 08:44:09,347 - INFO - Fila añadida a Google Sheets en rango A1647:M1647
+2026-05-29 08:44:10,362 - ERROR - No se encontro el boton de siguiente pagina...: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=148.0.7778.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7cb593+105d3]
+	chromedriver!GetHandleVerifier [0x7cb6c4+10704]
+	chromedriver!(No symbol) [0x5d1ea0]
+	chromedriver!(No symbol) [0x5c0dbe]
+	chromedriver!(No symbol) [0x5df98e]
+	chromedriver!(No symbol) [0x643cdc]
+	chromedriver!(No symbol) [0x65a2a9]
+	chromedriver!(No symbol) [0x63d516]
+	chromedriver!(No symbol) [0x6108e9]
+	chromedriver!(No symbol) [0x6116a4]
+	chromedriver!GetHandleVerifier [0xa53014+298054]
+	chromedriver!GetHandleVerifier [0xa4e603+293643]
+	chromedriver!GetHandleVerifier [0xa6ea05+2b3a45]
+	chromedriver!GetHandleVerifier [0x7e54e8+2a528]
+	chromedriver!GetHandleVerifier [0x7ecd1d+31d5d]
+	chromedriver!GetHandleVerifier [0x7d3e68+18ea8]
+	chromedriver!GetHandleVerifier [0x7d4015+19055]
+	chromedriver!GetHandleVerifier [0x7bd65f+269f]
+	KERNEL32!BaseThreadInitThunk [0x769e5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77c1d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77c1d7c1+231]
+
+2026-05-29 08:44:10,362 - INFO - No hay mas paginas para la fecha 01/01/2021.
+2026-05-29 08:44:10,366 - INFO - Iniciando proceso para fecha 02/01/2021
+2026-05-29 08:44:10,369 - CRITICAL - Error fatal inesperado: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7cb593+105d3]
+	chromedriver!GetHandleVerifier [0x7cb6c4+10704]
+	chromedriver!(No symbol) [0x5d1cde]
+	chromedriver!(No symbol) [0x60fb77]
+	chromedriver!(No symbol) [0x63d636]
+	chromedriver!(No symbol) [0x638861]
+	chromedriver!(No symbol) [0x638241]
+	chromedriver!(No symbol) [0x5a502e]
+	chromedriver!(No symbol) [0x5a55ce]
+	chromedriver!(No symbol) [0x5a5aad]
+	chromedriver!GetHandleVerifier [0xa53014+298054]
+	chromedriver!GetHandleVerifier [0xa4e603+293643]
+	chromedriver!GetHandleVerifier [0xa6ea05+2b3a45]
+	chromedriver!GetHandleVerifier [0x7e54e8+2a528]
+	chromedriver!GetHandleVerifier [0x7ecd1d+31d5d]
+	chromedriver!(No symbol) [0x5a4ba6]
+	chromedriver!(No symbol) [0x5a41e0]
+	chromedriver!GetHandleVerifier [0xbb87af+3fd7ef]
+	KERNEL32!BaseThreadInitThunk [0x769e5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77c1d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77c1d7c1+231]
+
+2026-05-29 08:44:10,370 - INFO - Proceso Finalizado

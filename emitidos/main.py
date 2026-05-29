@@ -5,12 +5,12 @@ from core.driver import *
 from core.login import *
 
 from core.filtros import (
+    boton_contar,
     boton_buscar,
-    # boton_contar,
+    desmarcar_tipo_documento,
     filtrar_fechas,
-    filtrar_fechas_y_buscar,
     filtros_comprobantes,
-    # opciones_uno_a_uno,
+    seleccionar_tipo_documento,
 )
 
 from core.descarga_tabla import descargar_filas_tabla
@@ -29,6 +29,25 @@ from config_global import obtener_fechas_modulo
 
 # Detectar módulo actual (emitidos o recibidos)
 MODULO_ACTUAL = os.path.basename(os.path.dirname(os.path.abspath(__file__)))
+
+
+def procesar_paginas_fecha(driver, fecha_progreso, progreso):
+    pagina_actual = 1
+    while True:
+        logging.info(f"Iniciando procesamiento de pagina {pagina_actual} para {fecha_progreso}")
+        descargar_filas_tabla(driver, 1, 100, fecha_progreso, pagina_actual, progreso)
+
+        resultado_next = boton_next_page(driver)
+
+        if resultado_next == "VOLVIO_PAGINA_1":
+            logging.info(f"El portal volvio a pagina 1 para {fecha_progreso}.")
+            break
+
+        if not resultado_next:
+            logging.info(f"No hay mas paginas para la fecha {fecha_progreso}.")
+            break
+
+        pagina_actual += 1
 
 
 def main():
@@ -55,7 +74,6 @@ def main():
             # opciones_uno_a_uno(driver)
 
             fecha_actual = fecha_inicial
-            usar_filtro_completo = True
             while fecha_actual <= fecha_final:
                 fecha_progreso = fecha_actual.strftime("%d/%m/%Y")
 
@@ -68,37 +86,25 @@ def main():
                 guardar_progreso(progreso)
                 logging.info(f"Iniciando proceso para fecha {fecha_progreso}")
 
-                if usar_filtro_completo:
-                    filtro_ok = filtrar_fechas(driver, fecha_progreso) and boton_buscar(driver)
-                    usar_filtro_completo = False
-                else:
-                    filtro_ok = filtrar_fechas_y_buscar(driver, fecha_progreso)
-
-                if not filtro_ok:
+                if not filtrar_fechas(driver, fecha_progreso):
                     logging.error(f"No se pudo preparar la busqueda para {fecha_progreso}. Saltando al siguiente dia.")
                     fecha_actual += timedelta(days=1)
-                    usar_filtro_completo = True
                     continue
 
-                pagina_actual = 1
-                while True:
-                    logging.info(f"Iniciando procesamiento de pagina {pagina_actual} para {fecha_progreso}")
-                    descargar_filas_tabla(driver, 1, 100, fecha_progreso, pagina_actual, progreso)
+                for tipo_documento in range(1, 8):
+                    if not seleccionar_tipo_documento(driver, tipo_documento):
+                        continue
 
-                    resultado_next = boton_next_page(driver)
+                    try:
+                        if boton_buscar(driver):
+                            boton_contar(driver)
+                            procesar_paginas_fecha(driver, fecha_progreso, progreso)
+                        else:
+                            logging.error(f"No se pudo buscar {fecha_progreso}, tipo {tipo_documento}.")
+                    finally:
+                        desmarcar_tipo_documento(driver, tipo_documento)
 
-                    if resultado_next == "VOLVIO_PAGINA_1":
-                        logging.info(f"El portal volvio a pagina 1. Fecha {fecha_progreso} finalizada.")
-                        marcar_fecha_procesada(fecha_progreso, progreso)
-                        break
-
-                    if not resultado_next:
-                        logging.info(f"No hay mas paginas para la fecha {fecha_progreso}.")
-                        marcar_fecha_procesada(fecha_progreso, progreso)
-                        break
-
-                    pagina_actual += 1
-
+                marcar_fecha_procesada(fecha_progreso, progreso)
                 fecha_actual += timedelta(days=1)
 
         else:

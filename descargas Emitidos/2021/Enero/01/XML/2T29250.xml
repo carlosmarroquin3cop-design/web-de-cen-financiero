@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<AttachedDocument xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns="urn:oasis:names:specification:ubl:schema:xsd:AttachedDocument-2">
+    <cbc:UBLVersionID>DIAN 2.1</cbc:UBLVersionID>
+    <cbc:CustomizationID>Documentos adjuntos</cbc:CustomizationID>
+    <cbc:ProfileID>DIAN 2.1</cbc:ProfileID>
+    <cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+    <cbc:ID>b538b81c1cb04978bc087903f49c14a7</cbc:ID>
+    <cbc:IssueDate>2021-01-01</cbc:IssueDate>
+    <cbc:IssueTime>23:01:01-05:00</cbc:IssueTime>
+    <cbc:DocumentType>Contenedor de Factura Electrónica</cbc:DocumentType>
+    <cbc:ParentDocumentID>2T29250</cbc:ParentDocumentID>
+    <cac:SenderParty>
+        <cac:PartyTaxScheme>
+            <cbc:RegistrationName>COOPERATIVA MULTIACTIVA DE SERVICIOS SOLIDARIOS COPSERVIR LTDA</cbc:RegistrationName>
+            <cbc:CompanyID schemeAgencyID="195" schemeID="3" schemeName="31">830011670</cbc:CompanyID>
+            <cbc:TaxLevelCode listName="48">O-13</cbc:TaxLevelCode>
+            <cac:TaxScheme>
+                <cbc:ID>01</cbc:ID>
+                <cbc:Name>IVA</cbc:Name>
+            </cac:TaxScheme>
+        </cac:PartyTaxScheme>
+    </cac:SenderParty>
+    <cac:ReceiverParty>
+        <cac:PartyTaxScheme>
+            <cbc:RegistrationName></cbc:RegistrationName>
+            <cbc:CompanyID schemeAgencyID="195" schemeID="" schemeName="13">1026272766</cbc:CompanyID>
+            <cbc:TaxLevelCode listName="49">R-99-PN</cbc:TaxLevelCode>
+            <cac:TaxScheme>
+                <cbc:ID>01</cbc:ID>
+                <cbc:Name>IVA</cbc:Name>
+            </cac:TaxScheme>
+        </cac:PartyTaxScheme>
+    </cac:ReceiverParty>
+    <cac:Attachment>
+        <cac:ExternalReference>
+            <cbc:MimeCode>text/xml</cbc:MimeCode>
+            <cbc:EncodingCode>UTF-8</cbc:EncodingCode>
+            <cbc:Description><![CDATA[<?xml version="1.0" encoding="UTF-8" standalone="no"?><Invoice xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2" xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:cdt="urn:DocumentInformation:names:specification:ubl:colombia:schema:xsd:DocumentInformationAggregateComponents-1" xmlns:chl="urn:carvajal:names:specification:ubl:colombia:schema:xsd:CarvajalHealthComponents-1" xmlns:clm54217="urn:un:unece:uncefact:codelist:specification:54217:2001" xmlns:clm66411="urn:un:unece:uncefact:codelist:specification:66411:2001" xmlns:clmIANAMIMEMediaType="urn:un:unece:uncefact:codelist:specification:IANAMIMEMediaType:2003" xmlns:cts="urn:carvajal:names:specification:ubl:colombia:schema:xsd:CarvajalAggregateComponents-1" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:grl="urn:General:names:specification:ubl:colombia:schema:xsd:GeneralAggregateComponents-1" xmlns:ipt="urn:DocumentInformation:names:specification:ubl:colombia:schema:xsd:InteroperabilidadPT-1" xmlns:qdt="urn:oasis:names:specification:ubl:schema:xsd:QualifiedDatatypes-2" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:udt="urn:un:unece:uncefact:data:specification:UnqualifiedDataTypesSchemaModule:2" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2 http://docs.oasis-open.org/ubl/os-UBL-2.1/xsd/maindoc/UBL-Invoice-2.1.xsd"><ext:UBLExtensions><ext:UBLExtension><ext:ExtensionContent><sts:DianExtensions><sts:InvoiceControl><sts:InvoiceAuthorization>18764006352293</sts:InvoiceAuthorization><sts:AuthorizationPeriod><cbc:StartDate>2020-10-27</cbc:StartDate><cbc:EndDate>2022-04-27</cbc:EndDate></sts:AuthorizationPeriod><sts:AuthorizedInvoices><sts:Prefix>2T29</sts:Prefix><sts:From>1</sts:From><sts:To>1500000</sts:To></sts:AuthorizedInvoices></sts:InvoiceControl><sts:InvoiceSource><cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode></sts:InvoiceSource><sts:SoftwareProvider><sts:ProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="0" schemeName="31">890321151</sts:ProviderID><sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">eb9d23d3-f109-42b3-aa4e-394e22481a69</sts:SoftwareID></sts:SoftwareProvider><sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">a1958a2ec6cd4a0735884e2a5268353d6902a056cb0f402f140d68d4bc28f74145852fcbb385af5dfd85d9224098d670</sts:SoftwareSecurityCode><sts:AuthorizationProvider><sts:AuthorizationProviderID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="4" schemeName="31">800197268</sts:AuthorizationProviderID></sts:AuthorizationProvider><sts:QRCode>https://catalogo-vpfe.dian.gov.co/document/searchqr?documentkey=47410834ac37ab898c6756cecd9d0f218ae68189ad9cea926f7077a68aa3ea8de3012fded1226c73e3c47041c69890d4</sts:QRCode></sts:DianExtensions></ext:ExtensionContent></ext:UBLExtension><ext:UBLExtension><ext:ExtensionContent><cts:AdditionalDocumentInformation><cts:Header><cts:PDFTemplate>CGEN08</cts:PDFTemplate></cts:Header><cts:Items><cts:Item><cts:LineNumber>1</cts:LineNumber></cts:Item><cts:Item><cts:LineNumber>1</cts:LineNumber></cts:Item><cts:Item><cts:LineNumber>1</cts:LineNumber></cts:Item><cts:Item><cts:LineNumber>1</cts:LineNumber></cts:Item></cts:Items></cts:AdditionalDocumentInformation></ext:ExtensionContent></ext:UBLExtension><ext:UBLExtension><ext:ExtensionContent><cdt:AdditionalDocumentInformation><cdt:Header><cdt:DocumentType>INVOIC</cdt:DocumentType></cdt:Header></cdt:AdditionalDocumentInformation></ext:ExtensionContent></ext:UBLExtension><ext:UBLExtension><ext:ExtensionContent><grl:AdditionalInformationGeneral><grl:Header><grl:AccountingSupplierParty><grl:Party><grl:PartyIdentificationID>830011670</grl:PartyIdentificationID></grl:Party></grl:AccountingSupplierParty><grl:AccountingCustomerParty><grl:Party/></grl:AccountingCustomerParty></grl:Header><grl:Items><grl:Item><grl:LineNumber>1</grl:LineNumber></grl:Item><grl:Item><grl:LineNumber>1</grl:LineNumber></grl:Item><grl:Item><grl:LineNumber>1</grl:LineNumber></grl:Item><grl:Item><grl:LineNumber>1</grl:LineNumber></grl:Item></grl:Items></grl:AdditionalInformationGeneral></ext:ExtensionContent></ext:UBLExtension><ext:UBLExtension><ext:ExtensionContent><ds:Signature Id="xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4-ref0" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>x6w1OpZ4WeRzgPDZj+8vEZshcOzW4NzXjk02iLAa5r8=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference URI="#xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4-keyinfo">
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>xu4+rXW7qInNo2eSIHOrdgxTu7PVELcMQMQx8KFJL+Q=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4-signedprops">
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>6kLnrpsrIPSTts3bEvhO6LspAJ3vC4VXlw2ONfNTHYk=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue Id="xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4-sigvalue">
+q/M9EpbElkROH+yWAwJ0Md5/r6pOCXkvSP99nJSuEGp6Mo3Voz5zBPiYzW70xBWyZ3sGtQCmM7BM
+/YRGlfxb9svFhxkAxLLZEspQ55XPMeOwM7856BgiigTGnukKfNEV3UajasNYGJUQucGqgk4h2Yea
+FFRXKW4UAk4fyn8fnI0BhwQGjD1JM0E1zAJjDxkkI6vTVGdkENwNXtcBPTyJbc1DFXn2EjjpT+1U
+ykbQLoYbFlJpzLC5P3EGnO9OxSVHi8r/gjhXHvkyfHFaOqf4zMSFeMnlfZ/vrPAtF93L8TcsWRO/
+OFOURjtLNQS+jqD53ub+cb4iQxvhDN8SQaDXHA==
+</ds:SignatureValue>
+<ds:KeyInfo Id="xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4-keyinfo">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIIgzCCBmugAwIBAgIIWBiWrFZOJ10wDQYJKoZIhvcNAQELBQAwgbQxIzAhBgkqhkiG9w0BCQEW
+FGluZm9AYW5kZXNzY2QuY29tLmNvMSMwIQYDVQQDExpDQSBBTkRFUyBTQ0QgUy5BLiBDbGFzZSBJ
+STEwMC4GA1UECxMnRGl2aXNpb24gZGUgY2VydGlmaWNhY2lvbiBlbnRpZGFkIGZpbmFsMRMwEQYD
+VQQKEwpBbmRlcyBTQ0QuMRQwEgYDVQQHEwtCb2dvdGEgRC5DLjELMAkGA1UEBhMCQ08wHhcNMTkw
+NTA2MTcxMzAwWhcNMjEwNTA1MTcxMjAwWjCCATgxGjAYBgNVBAkTEUNBTExFIDI5TiBOIDZBLTQw
+MSowKAYJKoZIhvcNAQkBFhthbmRyZXMuZ2FyY2lhY0BjYXJ2YWphbC5jb20xLzAtBgNVBAMTJkNB
+UlZBSkFMIFRFQ05PTE9HSUEgWSBTRVJWSUNJT1MgUy5BLlMuMRMwEQYDVQQFEwo4OTAzMjExNTEw
+MTYwNAYDVQQMEy1FbWlzb3IgRmFjdHVyYSBFbGVjdHJvbmljYSAtIFBlcnNvbmEgSnVyaWRpY2Ex
+KzApBgNVBAsTIkVtaXRpZG8gcG9yIEFuZGVzIFNDRCBDcmEgMjcgODYgNDMxDTALBgNVBAoTBENh
+bGkxDTALBgNVBAcTBENBTEkxGDAWBgNVBAgTD1ZBTExFIERFTCBDQVVDQTELMAkGA1UEBhMCQ08w
+ggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDswc5VbaWpm5483ZIDTSV6ohFVVJo0NlJq
+hT/S5cl67zaXiX3YggeYcd69sA+ql4D8uCti8wmfLt6qhDMogd5VZnHiDpDohdXx2edyhbZAm9iQ
+9yzPGSHUWM5lI+jjaOjl0Pz1gQozzltN+Sc3s/xBUKiPzUDnT8VborxkLSoQPudjj5HzeTgEBo/W
+OUIDP/wKviyVIXa99megi6aM3P3jx2rRkFa8CL8hhM4ufWQtUB+2b4JYxR/9J3xMPdqtc6d24bdv
+I3ZjiWb48PEJsA1nImwHbWEQ9tVHmKwGIbBN+uhlv9H0jjrEyxyMTJACiFrn8skMh+cNAV/+GKT+
+UlTPAgMBAAGjggMQMIIDDDAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFKhLtPQLp7Zb1KAohRCd
+BBMzxKf3MDcGCCsGAQUFBwEBBCswKTAnBggrBgEFBQcwAYYbaHR0cDovL29jc3AuYW5kZXNzY2Qu
+Y29tLmNvMCYGA1UdEQQfMB2BG2FuZHJlcy5nYXJjaWFjQGNhcnZhamFsLmNvbTCCAfEGA1UdIASC
+AegwggHkMIIB4AYNKwYBBAGB9EgBAgYBAjCCAc0wQQYIKwYBBQUHAgEWNWh0dHA6Ly93d3cuYW5k
+ZXNzY2QuY29tLmNvL2RvY3MvRFBDX0FuZGVzU0NEX1YzLjAucGRmMIIBhgYIKwYBBQUHAgIwggF4
+HoIBdABMAGEAIAB1AHQAaQBsAGkAegBhAGMAaQDzAG4AIABkAGUAIABlAHMAdABlACAAYwBlAHIA
+dABpAGYAaQBjAGEAZABvACAAZQBzAHQA4QAgAHMAdQBqAGUAdABhACAAYQAgAGwAYQBzACAAUABv
+AGwA7QB0AGkAYwBhAHMAIABkAGUAIABDAGUAcgB0AGkAZgBpAGMAYQBkAG8AIABkAGUAIABGAGEA
+YwB0AHUAcgBhAGMAaQDzAG4AIABFAGwAZQBjAHQAcgDzAG4AaQBjAGEAIAAoAFAAQwApACAAeQAg
+AEQAZQBjAGwAYQByAGEAYwBpAPMAbgAgAGQAZQAgAFAAcgDhAGMAdABpAGMAYQBzACAAZABlACAA
+QwBlAHIAdABpAGYAaQBjAGEAYwBpAPMAbgAgACgARABQAEMAKQAgAGUAcwB0AGEAYgBsAGUAYwBp
+AGQAYQBzACAAcABvAHIAIABBAG4AZABlAHMAIABTAEMARDAdBgNVHSUEFjAUBggrBgEFBQcDAgYI
+KwYBBQUHAwQwNwYDVR0fBDAwLjAsoCqgKIYmaHR0cDovL2NybC5hbmRlc3NjZC5jb20uY28vQ2xh
+c2VJSS5jcmwwHQYDVR0OBBYEFFgd1dgq8Rq+4+TTzVmQqwHi0fcJMA4GA1UdDwEB/wQEAwIF4DAN
+BgkqhkiG9w0BAQsFAAOCAgEAH0whOvGrE7bYokLffGtN8n8CdZ2UfcoXcQHJiMqWMI9L0v9m9lVF
+w1CApkq2cx1fgtATUDwpKjqzlvC/e3P/jTjSqFjydXGdcMr30i+ZRkCRO+RgkoDmG7cNmkzcQrFI
+sxy5oA3vQhS9CFUkxn4yX2Uhy0Zz5KPiPEs94Z7TDC1ayJhsFXMF0C89ppG1X353qssSueZNqH1P
+qsvrw8ZOBUWisalRiSCZfC+NOaxnA/jvPf0RK0r2ho+5Rj8EWoCVYhMrUkfbqGwipdOsjlp4ue7d
+LIZEvuAhaKs3xxjR/XvoKsX4FlMf2kAuRoGQGn0T89lGJB+UiQnvdZ0EM/4LTtLYeSwMUC+lRMzN
+4TA9+jf2eMzUc7AfaP5K0A0Ub+x4fcH9Y365XjyiqApowyH/sf7K1qLBmLnGL8vANKfQoCsmS26W
+C9mpONFFO41wkdnivCR6hUGwNmxYjra0AZJRYCFKrxFG/xezls8zqWSfH2fcUNbele7wGdQNGi+i
+jrEWtlL4WNQOTtCmdLf4efRp2l+rVFHmNT041KlN4BzLqaS942DOUG6S89oeOaf1RcA6P5UussvR
+IX9uKGWmSLZw6wfg71Po2cvFEVM156DiC40X3WE3vH3F0Eszw4Ircblvoj68F+2FJOBubA02eOUd
+/zzn26IGHwnzSWAWLeLcT8U=
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object><xades:QualifyingProperties Target="#xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4"><xades:SignedProperties Id="xmldsig-b0fc7ef0-7b37-4c50-9815-9a52e8f6c8e4-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2021-01-01T23:00:58.489-05:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>+yl/eIUNWsM3rvPnWcdgN/LO+kPCLnheLS1z7FKP9cA=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO,L=Bogota D.C.,O=Andes SCD.,OU=Division de certificacion entidad final,CN=CA ANDES SCD S.A. Clase II,1.2.840.113549.1.9.1=#1614696e666f40616e6465737363642e636f6d2e636f</ds:X509IssuerName><ds:X509SerialNumber>6347989341705217885</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>oEsyOEeUGTXr45Jr0jHJx3l/9CxcsxPMOTarEiXOclY=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO,L=Bogota D.C.,O=Andes SCD,OU=Division de certificacion,CN=ROOT CA ANDES SCD S.A.,1.2.840.113549.1.9.1=#1614696e666f40616e6465737363642e636f6d2e636f</ds:X509IssuerName><ds:X509SerialNumber>8136867327090815624</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Cs7emRwtXWVYHJrqS9eXEXfUcFyJJBqFhDFOetHu8ts=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO,L=Bogota D.C.,O=Andes SCD,OU=Division de certificacion,CN=ROOT CA ANDES SCD S.A.,1.2.840.113549.1.9.1=#1614696e666f40616e6465737363642e636f6d2e636f</ds:X509IssuerName><ds:X509SerialNumber>3184328748892787122</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>third party</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object>
+</ds:Signature></ext:ExtensionContent></ext:UBLExtension></ext:UBLExtensions><cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID><cbc:CustomizationID>10</cbc:CustomizationID><cbc:ProfileID>DIAN 2.1</cbc:ProfileID><cbc:ProfileExecutionID>1</cbc:ProfileExecutionID><cbc:ID>2T29250</cbc:ID><cbc:UUID schemeID="1" schemeName="CUFE-SHA384">47410834ac37ab898c6756cecd9d0f218ae68189ad9cea926f7077a68aa3ea8de3012fded1226c73e3c47041c69890d4</cbc:UUID><cbc:IssueDate>2021-01-02</cbc:IssueDate><cbc:IssueTime>22:01:11-05:00</cbc:IssueTime><cbc:DueDate>2021-01-02</cbc:DueDate><cbc:InvoiceTypeCode>01</cbc:InvoiceTypeCode><cbc:Note>1.- Recepcion FE - facturacionelectronica@copservir.com|GRANDES CONTRIBUYENTES S/RESOLUCION 12635 DEL 14 DICIEMBRE/18|REGIMEN COMUN|AGENTE RETENEDOR DE IVA|ACTIVIDAD ECONOMICA 4773|NO PRACTICAR RETENCION EN LA FUENTE PERTENECEMOS AL        REGIMEN TRIBUTARIO ESPECIAL|RESOLUCION DIAN No. 18764006352293 FECHA VIGENCIA DESDE 2020-10-27 HASTA 2022-04-27 NUMERACION DEL No. 2T291 AL 2T291500000</cbc:Note><cbc:Note>3.- TARJETA DEBITO: $36,850</cbc:Note><cbc:Note>CTS1.- JENY ALEXANDRA RAMÍREZ RUIZ</cbc:Note><cbc:Note>6.- A CREDITO|TREINTA Y SEIS MIL OCHOCIENTOS CINCUENTA PESOS </cbc:Note><cbc:Note>8.- A|3164781076 - 3178544260|C|D|E|MENDOZA VARGAS SILVIA ALEJANDRA</cbc:Note><cbc:Note>9.- BOGOTADC-VENTAS Cl 13 42 10</cbc:Note><cbc:Note>10.- |Colombia|REBAJA 1 ALSACIA|250|5||</cbc:Note><cbc:Note>11.- 0|3|100|0|0</cbc:Note><cbc:Note>OTO.-0|</cbc:Note><cbc:Note>El ejemplar que reciba la DIAN se utilizará sólo para fines de control, verificación y fiscalización</cbc:Note><cbc:Note>NumFac: 2T29250 FecFac: 2021-01-02 HorFac: 22:01:11-05:00 NitFac: 830011670 DocAdq: 1026272766 ValFac: 36458.82 ValIva: 391.18 ValOtroIm: 0.00 ValTolFac: 36850.00 CUFE:  47410834ac37ab898c6756cecd9d0f218ae68189ad9cea926f7077a68aa3ea8de3012fded1226c73e3c47041c69890d4 https://catalogo-vpfe.dian.gov.co/document/searchqr?documentkey=47410834ac37ab898c6756cecd9d0f218ae68189ad9cea926f7077a68aa3ea8de3012fded1226c73e3c47041c69890d4</cbc:Note><cbc:Note>NumFac: 2T29250 FecFac: 2021-01-02 HorFac: 22:01:11-05:00 ValFac: 36850.00 CodImp1: 01 ValImp1: 391.18 CodImp2: 02 ValImp2: 0.00 CodImp3: 03 ValImp3: 0.00 ValTot: 36458.82 NitOFE: 830011670 NumAdq: 1026272766 TipoAmbiente: 1 String: 2T292502021-01-0222:01:11-05:0036458.8201391.18040.00030.0036850.0083001167010262727661</cbc:Note><cbc:DocumentCurrencyCode>COP</cbc:DocumentCurrencyCode><cbc:LineCountNumeric>4</cbc:LineCountNumeric><cac:ReceiptDocumentReference><cbc:ID>x</cbc:ID><cbc:IssueDate>2021-01-02</cbc:IssueDate></cac:ReceiptDocumentReference><cac:AccountingSupplierParty><cbc:AdditionalAccountID>1</cbc:AdditionalAccountID><cac:Party><cac:PartyName><cbc:Name>COPSERVIR LTDA</cbc:Name></cac:PartyName><cac:PhysicalLocation><cac:Address><cbc:ID>76001</cbc:ID><cbc:CityName>CALI</cbc:CityName><cbc:CountrySubentity>Valle del Cauca</cbc:CountrySubentity><cbc:CountrySubentityCode>76</cbc:CountrySubentityCode><cac:AddressLine><cbc:Line>Calle 18 #121-130 Av. Cañas Gordas</cbc:Line></cac:AddressLine><cac:Country><cbc:IdentificationCode>CO</cbc:IdentificationCode><cbc:Name languageID="es">Colombia</cbc:Name></cac:Country></cac:Address></cac:PhysicalLocation><cac:PartyTaxScheme><cbc:RegistrationName>COOPERATIVA MULTIACTIVA DE SERVICIOS SOLIDARIOS COPSERVIR LTDA</cbc:RegistrationName><cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="3" schemeName="31">830011670</cbc:CompanyID><cbc:TaxLevelCode listName="48">O-13</cbc:TaxLevelCode><cac:RegistrationAddress><cbc:ID>76001</cbc:ID><cbc:CityName>CALI</cbc:CityName><cbc:CountrySubentity>Valle del Cauca</cbc:CountrySubentity><cbc:CountrySubentityCode>76</cbc:CountrySubentityCode><cac:AddressLine><cbc:Line/></cac:AddressLine><cac:Country><cbc:IdentificationCode>CO</cbc:IdentificationCode><cbc:Name languageID="es">Colombia</cbc:Name></cac:Country></cac:RegistrationAddress><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme><cac:PartyLegalEntity><cbc:RegistrationName>COPSERVIR LTDA</cbc:RegistrationName><cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="3" schemeName="31">830011670</cbc:CompanyID></cac:PartyLegalEntity><cac:Contact><cbc:Telephone>1 3351700</cbc:Telephone><cbc:ElectronicMail>copservir@copservir.com</cbc:ElectronicMail></cac:Contact></cac:Party><cac:SellerContact><cbc:Name>MENDOZA VARGAS SILVIA ALEJANDRA</cbc:Name></cac:SellerContact></cac:AccountingSupplierParty><cac:AccountingCustomerParty><cbc:SupplierAssignedAccountID>0000145436</cbc:SupplierAssignedAccountID><cbc:AdditionalAccountID>2</cbc:AdditionalAccountID><cac:Party><cac:PartyIdentification><cbc:ID schemeID="" schemeName="13">1026272766</cbc:ID></cac:PartyIdentification><cac:PhysicalLocation><cac:Address><cbc:ID>11001</cbc:ID><cbc:CityName>BOGOTA D.C.</cbc:CityName><cbc:PostalZone>57</cbc:PostalZone><cbc:CountrySubentity>BOGOTA</cbc:CountrySubentity><cbc:CountrySubentityCode>11</cbc:CountrySubentityCode><cac:AddressLine><cbc:Line>NO REGISTRA</cbc:Line></cac:AddressLine><cac:Country><cbc:IdentificationCode>CO</cbc:IdentificationCode><cbc:Name languageID="es">Colombia</cbc:Name></cac:Country></cac:Address></cac:PhysicalLocation><cac:PartyTaxScheme><cbc:RegistrationName/><cbc:CompanyID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)" schemeID="" schemeName="13">1026272766</cbc:CompanyID><cbc:TaxLevelCode listName="49">R-99-PN</cbc:TaxLevelCode><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:PartyTaxScheme><cac:Contact><cbc:Name>undefined</cbc:Name><cbc:Telephone>0</cbc:Telephone><cbc:ElectronicMail>alexandra.jarr@gmail.com</cbc:ElectronicMail></cac:Contact><cac:Person><cbc:FirstName>JENY ALEXANDRA</cbc:FirstName><cbc:FamilyName>RAMÍREZ RUIZ</cbc:FamilyName></cac:Person></cac:Party></cac:AccountingCustomerParty><cac:Delivery><cac:DeliveryAddress><cbc:ID>000001</cbc:ID><cbc:CityName>BOGOTA D.C.</cbc:CityName><cac:AddressLine><cbc:Line>Carrera 90A#8a-85</cbc:Line></cac:AddressLine><cac:Country><cbc:IdentificationCode>CO</cbc:IdentificationCode></cac:Country></cac:DeliveryAddress><cac:DeliveryParty><cac:PartyTaxScheme><cac:TaxScheme/></cac:PartyTaxScheme></cac:DeliveryParty></cac:Delivery><cac:DeliveryTerms><cac:DeliveryLocation/></cac:DeliveryTerms><cac:PaymentMeans><cbc:ID>2</cbc:ID><cbc:PaymentMeansCode>48</cbc:PaymentMeansCode><cbc:PaymentDueDate>2020-09-29</cbc:PaymentDueDate></cac:PaymentMeans><cac:AllowanceCharge><cbc:ID>1</cbc:ID><cbc:ChargeIndicator>true</cbc:ChargeIndicator><cbc:MultiplierFactorNumeric>100</cbc:MultiplierFactorNumeric><cbc:Amount currencyID="COP">0</cbc:Amount><cbc:BaseAmount currencyID="COP">0</cbc:BaseAmount></cac:AllowanceCharge><cac:AllowanceCharge><cbc:ID>2</cbc:ID><cbc:ChargeIndicator>false</cbc:ChargeIndicator><cbc:AllowanceChargeReasonCode>10</cbc:AllowanceChargeReasonCode><cbc:AllowanceChargeReason>Bono</cbc:AllowanceChargeReason><cbc:MultiplierFactorNumeric>100</cbc:MultiplierFactorNumeric><cbc:Amount currencyID="COP">0</cbc:Amount><cbc:BaseAmount currencyID="COP">0</cbc:BaseAmount></cac:AllowanceCharge><cac:PaymentExchangeRate><cbc:SourceCurrencyCode>COP</cbc:SourceCurrencyCode><cbc:SourceCurrencyBaseRate>1.00</cbc:SourceCurrencyBaseRate><cbc:TargetCurrencyCode>COP</cbc:TargetCurrencyCode><cbc:TargetCurrencyBaseRate>1.00</cbc:TargetCurrencyBaseRate><cbc:CalculationRate>1.0000</cbc:CalculationRate><cbc:Date>2020-08-06</cbc:Date></cac:PaymentExchangeRate><cac:PaymentAlternativeExchangeRate><cbc:SourceCurrencyCode>COP</cbc:SourceCurrencyCode><cbc:SourceCurrencyBaseRate>1.00</cbc:SourceCurrencyBaseRate><cbc:TargetCurrencyCode>COP</cbc:TargetCurrencyCode><cbc:TargetCurrencyBaseRate>1.00</cbc:TargetCurrencyBaseRate><cbc:CalculationRate>1.0000</cbc:CalculationRate><cbc:Date>2020-01-08</cbc:Date></cac:PaymentAlternativeExchangeRate><cac:TaxTotal><cbc:TaxAmount currencyID="COP">391.18</cbc:TaxAmount><cac:TaxSubtotal><cbc:TaxableAmount currencyID="COP">2058.82</cbc:TaxableAmount><cbc:TaxAmount currencyID="COP">391.18</cbc:TaxAmount><cac:TaxCategory><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal><cac:LegalMonetaryTotal><cbc:LineExtensionAmount currencyID="COP">36458.82</cbc:LineExtensionAmount><cbc:TaxExclusiveAmount currencyID="COP">2058.82</cbc:TaxExclusiveAmount><cbc:TaxInclusiveAmount currencyID="COP">36850</cbc:TaxInclusiveAmount><cbc:AllowanceTotalAmount currencyID="COP">0</cbc:AllowanceTotalAmount><cbc:ChargeTotalAmount currencyID="COP">0</cbc:ChargeTotalAmount><cbc:PayableAmount currencyID="COP">36850</cbc:PayableAmount></cac:LegalMonetaryTotal><cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:Note>ITE_10|||0000000000000|BX</cbc:Note><cbc:Note>ITE_19|2058.82</cbc:Note><cbc:Note>ITE_20|COP</cbc:Note><cbc:Note>ITE_21|2450</cbc:Note><cbc:Note>NTI_1|||SERVICIO</cbc:Note><cbc:Note>IA178</cbc:Note><cbc:InvoicedQuantity unitCode="94">1</cbc:InvoicedQuantity><cbc:LineExtensionAmount currencyID="COP">2058.82</cbc:LineExtensionAmount><cac:AllowanceCharge><cbc:ID>0</cbc:ID><cbc:ChargeIndicator>false</cbc:ChargeIndicator><cbc:MultiplierFactorNumeric>0</cbc:MultiplierFactorNumeric><cbc:Amount currencyID="COP">0</cbc:Amount><cbc:BaseAmount currencyID="COP">2058.82</cbc:BaseAmount></cac:AllowanceCharge><cac:TaxTotal><cbc:TaxAmount currencyID="COP">391.18</cbc:TaxAmount><cac:TaxSubtotal><cbc:TaxableAmount currencyID="COP">2058.82</cbc:TaxableAmount><cbc:TaxAmount currencyID="COP">391.18</cbc:TaxAmount><cac:TaxCategory><cbc:Percent>19.00</cbc:Percent><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal><cac:Item><cbc:Description>DOMICILIO</cbc:Description><cac:BuyersItemIdentification><cbc:ID>IA178</cbc:ID></cac:BuyersItemIdentification><cac:SellersItemIdentification><cbc:ID>D00001</cbc:ID></cac:SellersItemIdentification><cac:StandardItemIdentification><cbc:ID schemeAgencyID="" schemeID="020" schemeName="">0000000000000</cbc:ID></cac:StandardItemIdentification></cac:Item><cac:Price><cbc:PriceAmount currencyID="COP">2058.82</cbc:PriceAmount><cbc:BaseQuantity unitCode="94">1</cbc:BaseQuantity></cac:Price></cac:InvoiceLine><cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:Note>ITE_10|||7703283163013|BX</cbc:Note><cbc:Note>ITE_19|27050</cbc:Note><cbc:Note>ITE_20|COP</cbc:Note><cbc:Note>ITE_21|27050</cbc:Note><cbc:Note>NTI_1|||TUBO X 10 GR</cbc:Note><cbc:Note>IA178</cbc:Note><cbc:InvoicedQuantity unitCode="94">1</cbc:InvoicedQuantity><cbc:LineExtensionAmount currencyID="COP">27050</cbc:LineExtensionAmount><cac:AllowanceCharge><cbc:ID>0</cbc:ID><cbc:ChargeIndicator>false</cbc:ChargeIndicator><cbc:MultiplierFactorNumeric>0</cbc:MultiplierFactorNumeric><cbc:Amount currencyID="COP">0</cbc:Amount><cbc:BaseAmount currencyID="COP">27050</cbc:BaseAmount></cac:AllowanceCharge><cac:TaxTotal><cbc:TaxAmount currencyID="COP">0</cbc:TaxAmount><cac:TaxSubtotal><cbc:TaxableAmount currencyID="COP">0</cbc:TaxableAmount><cbc:TaxAmount currencyID="COP">0</cbc:TaxAmount><cac:TaxCategory><cbc:Percent>0</cbc:Percent><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal><cac:Item><cbc:Description>TERRAMICINA UNG. OFTALMICO</cbc:Description><cac:BuyersItemIdentification><cbc:ID>IA178</cbc:ID></cac:BuyersItemIdentification><cac:SellersItemIdentification><cbc:ID>16565</cbc:ID></cac:SellersItemIdentification><cac:StandardItemIdentification><cbc:ID schemeAgencyID="" schemeID="020" schemeName="">7703283163013</cbc:ID></cac:StandardItemIdentification></cac:Item><cac:Price><cbc:PriceAmount currencyID="COP">27050</cbc:PriceAmount><cbc:BaseQuantity unitCode="94">1</cbc:BaseQuantity></cac:Price></cac:InvoiceLine><cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:Note>ITE_10|||7703712036130|BX</cbc:Note><cbc:Note>ITE_19|3950</cbc:Note><cbc:Note>ITE_20|COP</cbc:Note><cbc:Note>ITE_21|3950</cbc:Note><cbc:Note>NTI_1|||CAJA X 20.00 TAB</cbc:Note><cbc:Note>IA178</cbc:Note><cbc:InvoicedQuantity unitCode="94">1</cbc:InvoicedQuantity><cbc:LineExtensionAmount currencyID="COP">3950</cbc:LineExtensionAmount><cac:AllowanceCharge><cbc:ID>0</cbc:ID><cbc:ChargeIndicator>false</cbc:ChargeIndicator><cbc:MultiplierFactorNumeric>0</cbc:MultiplierFactorNumeric><cbc:Amount currencyID="COP">0</cbc:Amount><cbc:BaseAmount currencyID="COP">3950</cbc:BaseAmount></cac:AllowanceCharge><cac:TaxTotal><cbc:TaxAmount currencyID="COP">0</cbc:TaxAmount><cac:TaxSubtotal><cbc:TaxableAmount currencyID="COP">0</cbc:TaxableAmount><cbc:TaxAmount currencyID="COP">0</cbc:TaxAmount><cac:TaxCategory><cbc:Percent>0</cbc:Percent><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal><cac:Item><cbc:Description>DICLOFENACO 50 MG (COASPHARMA)</cbc:Description><cac:BuyersItemIdentification><cbc:ID>IA178</cbc:ID></cac:BuyersItemIdentification><cac:SellersItemIdentification><cbc:ID>33662</cbc:ID></cac:SellersItemIdentification><cac:StandardItemIdentification><cbc:ID schemeAgencyID="" schemeID="020" schemeName="">7703712036130</cbc:ID></cac:StandardItemIdentification></cac:Item><cac:Price><cbc:PriceAmount currencyID="COP">3950</cbc:PriceAmount><cbc:BaseQuantity unitCode="94">1</cbc:BaseQuantity></cac:Price></cac:InvoiceLine><cac:InvoiceLine><cbc:ID>1</cbc:ID><cbc:Note>ITE_10|||7703763280612|BX</cbc:Note><cbc:Note>ITE_19|3400</cbc:Note><cbc:Note>ITE_20|COP</cbc:Note><cbc:Note>ITE_21|3400</cbc:Note><cbc:Note>NTI_1|||CAJA X 20.00 TAB</cbc:Note><cbc:Note>IA178</cbc:Note><cbc:InvoicedQuantity unitCode="94">1</cbc:InvoicedQuantity><cbc:LineExtensionAmount currencyID="COP">3400</cbc:LineExtensionAmount><cac:AllowanceCharge><cbc:ID>0</cbc:ID><cbc:ChargeIndicator>false</cbc:ChargeIndicator><cbc:MultiplierFactorNumeric>0</cbc:MultiplierFactorNumeric><cbc:Amount currencyID="COP">0</cbc:Amount><cbc:BaseAmount currencyID="COP">3400</cbc:BaseAmount></cac:AllowanceCharge><cac:TaxTotal><cbc:TaxAmount currencyID="COP">0</cbc:TaxAmount><cac:TaxSubtotal><cbc:TaxableAmount currencyID="COP">0</cbc:TaxableAmount><cbc:TaxAmount currencyID="COP">0</cbc:TaxAmount><cac:TaxCategory><cbc:Percent>0</cbc:Percent><cac:TaxScheme><cbc:ID>01</cbc:ID><cbc:Name>IVA</cbc:Name></cac:TaxScheme></cac:TaxCategory></cac:TaxSubtotal></cac:TaxTotal><cac:Item><cbc:Description>DICLOFENACO 50 MG LA SANT</cbc:Description><cac:BuyersItemIdentification><cbc:ID>IA178</cbc:ID></cac:BuyersItemIdentification><cac:SellersItemIdentification><cbc:ID>40545</cbc:ID></cac:SellersItemIdentification><cac:StandardItemIdentification><cbc:ID schemeAgencyID="" schemeID="020" schemeName="">7703763280612</cbc:ID></cac:StandardItemIdentification></cac:Item><cac:Price><cbc:PriceAmount currencyID="COP">3400</cbc:PriceAmount><cbc:BaseQuantity unitCode="94">1</cbc:BaseQuantity></cac:Price></cac:InvoiceLine></Invoice>]]></cbc:Description>
+        </cac:ExternalReference>
+    </cac:Attachment>
+    <cac:ParentDocumentLineReference>
+        <cbc:LineID>1</cbc:LineID>
+        <cac:DocumentReference>
+            <cbc:ID>2T29250</cbc:ID>
+            <cbc:UUID schemeName="CUFE-SHA384">47410834ac37ab898c6756cecd9d0f218ae68189ad9cea926f7077a68aa3ea8de3012fded1226c73e3c47041c69890d4</cbc:UUID>
+            <cbc:IssueDate>2021-01-02</cbc:IssueDate>
+            <cbc:DocumentType>ApplicationResponse</cbc:DocumentType>
+            <cac:Attachment>
+                <cac:ExternalReference>
+                    <cbc:MimeCode>text/xml</cbc:MimeCode>
+                    <cbc:EncodingCode>UTF-8</cbc:EncodingCode>
+                    <cbc:Description><![CDATA[<?xml version="1.0" encoding="utf-8" standalone="no"?><ApplicationResponse xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2" xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2" xmlns:ext="urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2" xmlns:sts="dian:gov:co:facturaelectronica:Structures-2-1" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns="urn:oasis:names:specification:ubl:schema:xsd:ApplicationResponse-2">
+  <ext:UBLExtensions>
+    <ext:UBLExtension>
+      <ext:ExtensionContent>
+        <sts:DianExtensions>
+          <sts:InvoiceSource>
+            <cbc:IdentificationCode listAgencyID="6" listAgencyName="United Nations Economic Commission for Europe" listSchemeURI="urn:oasis:names:specification:ubl:codelist:gc:CountryIdentificationCode-2.1">CO</cbc:IdentificationCode>
+          </sts:InvoiceSource>
+          <sts:SoftwareProvider>
+            <sts:ProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:ProviderID>
+            <sts:SoftwareID schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">...</sts:SoftwareID>
+          </sts:SoftwareProvider>
+          <sts:SoftwareSecurityCode schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">...</sts:SoftwareSecurityCode>
+          <sts:AuthorizationProvider>
+            <sts:AuthorizationProviderID schemeID="4" schemeName="31" schemeAgencyID="195" schemeAgencyName="CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)">800197268</sts:AuthorizationProviderID>
+          </sts:AuthorizationProvider>
+        </sts:DianExtensions>
+      </ext:ExtensionContent>
+    </ext:UBLExtension>
+    <ext:UBLExtension>
+      <ext:ExtensionContent><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-9c9ac4a2-740d-4211-a50f-3826fd8d3141"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-b10e64e6-cf1c-4612-a7a0-4ba7ae87c947" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>lgbP7K4CnBcUDX2B8Y49cACRwjmQ1YCv+BwAWw8bT6o=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#Signature-9c9ac4a2-740d-4211-a50f-3826fd8d3141-KeyInfo"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>jM2gO9stWtPd9qSVnJkSvbu++SkS6SFnaB4/f6J2heE=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-Signature-9c9ac4a2-740d-4211-a50f-3826fd8d3141-signedprops"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>eeiVTUL1rhbYhqNYAqt4cIHFIx+U6IONwN7B2IGbDFg=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-9c9ac4a2-740d-4211-a50f-3826fd8d3141">S3S63RCOnH7tjW4B6RFkoJQhXPjASZW9Q2N9kNMv8Nf6cTLpDJ5uc7uS70svCakywS4jKc1Rg/GOXDPp4JUe5EZZdSDdQ6ODhmOtezC1bzWSPVI/5KaZstzueJcOJnn0Pba6Uk7MZgqGm+LBS1uWneYWWMfvM8SJAgjcbt24qciRH9+vS01su1YwukWZSkdn038cJ1IoN6SyqRCZwKfLA/A38BuQhmh/rzsplfIXNtvCR9oB/bSTpvh7DSIUsHOUo83BVp36v8Ry9TEEIcSD+SohXXhLI3t1DnlMzoU3WdZMoEz/iVdca5CRKUOcjszLz4jlTXTYyFBI6Lpu7JcK0w==</ds:SignatureValue><ds:KeyInfo Id="Signature-9c9ac4a2-740d-4211-a50f-3826fd8d3141-KeyInfo"><ds:X509Data><ds:X509Certificate>MIIHzTCCBbWgAwIBAgIKF+jd0stChUreqDANBgkqhkiG9w0BAQsFADCBhjEeMBwGCSqGSIb3DQEJARYPaW5mb0Bnc2UuY29tLmNvMSUwIwYDVQQDExxBdXRvcmlkYWQgU3Vib3JkaW5hZGEgMDEgR1NFMQwwCgYDVQQLEwNQS0kxDDAKBgNVBAoTA0dTRTEUMBIGA1UEBxMLQm9nb3RhIEQuQy4xCzAJBgNVBAYTAkNPMB4XDTIwMTEzMDA1MDAwMFoXDTIxMTEzMDA1MDAwMFowggE/MR0wGwYDVQQJDBRDQVJSRVJBIDcgIyA2IEMgLSA1NDFIMEYGA1UEDQw/RmFjdHVyYWRvciBFbGVjdHJvbmljbyBQLkogcG9yIEdTRSBDYWxsZSA3MyA3LTMxIFBpc28gMyBUb3JyZSBCMQ8wDQYDVQQIDAZCT0dPVEExFDASBgNVBAcMC0JPR09UQSBELkMuMSQwIgYJKoZIhvcNAQkBFhVjbWlyYW5kYWFAZGlhbi5nb3YuY28xCzAJBgNVBAYTAkNPMTswOQYDVQQDDDJVLkEuRS4gRElSRUNDSU9OIERFIElNUFVFU1RPUyBZIEFEVUFOQVMgTkFDSU9OQUxFUzEaMBgGCisGAQQBpGYBAwIMCjgwMDE5NzI2ODQxDDAKBgNVBCkMA05JVDETMBEGA1UEBRMKODAwMTk3MjY4NDCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAIZUiMwo29bNOZKwRWN1HP5sLXLfpskYvd6n+5JES3U2pgXsJcIJ7UR1p8SgNwTFkUgjghgBmi65nX03yT0dviHr+2v+h3HdMmkgUOwKSyZyy+SXDfhggOQ8gcOQEk7HljmecqYlEowOpFBr8sKjxm8GAk7W8BWdsOjUY29vQhiFAkmD+UC9+/LOmv1wgc3fHCOkG8Ar8+cpbock8/+56XYBeitmv/qYjkgIn4W4OldaZqy8sz9rExMba1Or9sJjApmK2i5gd2jFxmw/ij2A49cvEo51+qRNXwzpmdGTIknSR31gfHwOnuMwW320abMBS0dlxnAD/IfxWPILVgwu63kCAwEAAaOCAn8wggJ7MAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUQbzUOXi4g6MXGgiaqbgEAgkt2JkwaAYIKwYBBQUHAQEEXDBaMDIGCCsGAQUFBzAChiZodHRwczovL2NlcnRzMi5nc2UuY29tLmNvL0NBX1NVQjAxLmNydDAkBggrBgEFBQcwAYYYaHR0cHM6Ly9vY3NwMi5nc2UuY29tLmNvMCAGA1UdEQQZMBeBFWNtaXJhbmRhYUBkaWFuLmdvdi5jbzCCATcGA1UdIAEB/wSCASswggEnMIIBIwYLKwYBBAGB8yABBAgwggESMHkGCCsGAQUFBwICMG0Ma0xhIHV0aWxpemFjacOzbiBkZSBlc3RlIGNlcnRpZmljYWRvIGVzdMOhIHN1amV0byBhIGxhcyBQb2zDrXRpY2FzIGRlIENlcnRpZmljYWRvIGV4cHVlc3RhcyBlbiBsYSBVUkwgZGUgQ1BTMIGUBggrBgEFBQcCARaBh2h0dHBzOi8vZ3NlLmNvbS5jby9kb2N1bWVudG9zL2Zvcm11bGFyaW9zLzI1YWJyMTkvMDgwNDIwMjAvUG9sJUMzJUFEdGljYXMlMjBkZSUyMENlcnRpZmljYWRvJTIwcGFyYSUyMENlcnRpZmljYWRvcyUyMERpZ2l0YWxlcyUyMFY4LnBkZjAdBgNVHSUEFjAUBggrBgEFBQcDAgYIKwYBBQUHAwQwNQYDVR0fBC4wLDAqoCigJoYkaHR0cHM6Ly9jcmwyLmdzZS5jb20uY28vQ0FfU1VCMDEuY3JsMB0GA1UdDgQWBBRceTS1cgqbrL75fE9Ju25IWp77tDAOBgNVHQ8BAf8EBAMCBPAwDQYJKoZIhvcNAQELBQADggIBABYCO83C6iyXV/9Ukcq0C9pSH8U5c/w9veIPsG+ycX3iHqxvgePQ+do5OUcwm46VKoC3TGsDahncToRr3ZIa2SFi3uKyszWmKZgohWWEA3sTw0XARbp+So88LNxVqCrn8Rj3AfPsANWyVv00etms139+X9YJHuZxt6bZPwh5t+glK4tgAXZ/wSqWOB5IDU8oOvCDtl/fONdhX9oGFPKD4bKooR/wlglEUiUKlQp/QICUISS8cB61SLKMfT4Hnvn7I6Y6X2Nx5ZCvHRTa9vFmw39hIEKMhg/21sSPv/IQuRfIU4CppiX9Vawthl2Vkwv37lPm/h4YcL/x/O8hpraZV+XB+1T9c7TT+OqvGt2nM0/CojFE/UEw72a7Y7JWhj4JFJEzlpnyc1wUZx0wHEQ9ED954vx3BRrniHoJ0qteLM1RmF3JhUilj3eIUnDOwAyOfw5cxpv+gMDN5XsIfmAhuFSzcLPT3DI21lopP90kYZCHtCQyWG16UK6RejHLNNne7JEFwOSEDDv7wCv6sOmVnDyzXZ2vVp6yKs0ORQVyPEjjWb6qUgBbibJ/Cg+VwBVpz7Yn6rhbXZKpgYKruhY3P9g1mU+kI+ZZRW17B3qoQftsa9+ayPW8OP3MNp1RGIfMBgIppYFqOEqoyMKJymA/dKrNVeY6TV8YGLlOyUmIPBJl</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>hlSIzCjb1s05krBFY3Uc/mwtct+myRi93qf7kkRLdTamBewlwgntRHWnxKA3BMWRSCOCGAGaLrmdfTfJPR2+Iev7a/6Hcd0yaSBQ7ApLJnLL5JcN+GCA5DyBw5ASTseWOZ5ypiUSjA6kUGvywqPGbwYCTtbwFZ2w6NRjb29CGIUCSYP5QL378s6a/XCBzd8cI6QbwCvz5yluhyTz/7npdgF6K2a/+piOSAifhbg6V1pmrLyzP2sTExtrU6v2wmMCmYraLmB3aMXGbD+KPYDj1y8SjnX6pE1fDOmZ0ZMiSdJHfWB8fA6e4zBbfbRpswFLR2XGcAP8h/FY8gtWDC7reQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-da6a105d-8456-4601-9624-3f8cc86561a3"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-fa12071a-8460-4d0c-9825-5b129a879169" Target="#Signature-9c9ac4a2-740d-4211-a50f-3826fd8d3141"><xades:SignedProperties Id="xmldsig-Signature-9c9ac4a2-740d-4211-a50f-3826fd8d3141-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2021-01-01T23:01:00-05:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>gFUzc+gKfd53qDUgf9rg91Kxp3eCGcDWe8o21A1/jMk=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CO, L=Bogota D.C., O=GSE, OU=PKI, CN=Autoridad Subordinada 01 GSE, E=info@gse.com.co</ds:X509IssuerName><ds:X509SerialNumber>112910057792616511757992</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://facturaelectronica.dian.gov.co/politicadefirma/v2/politicadefirmav2.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>dMoMvtcG5aIzgYo0tIsSQeVJBDnUnfSOfBpxXrmor0Y=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>supplier</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-b10e64e6-cf1c-4612-a7a0-4ba7ae87c947"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></ext:ExtensionContent>
+    </ext:UBLExtension>
+  </ext:UBLExtensions>
+  <cbc:UBLVersionID>UBL 2.1</cbc:UBLVersionID>
+  <cbc:CustomizationID>1</cbc:CustomizationID>
+  <cbc:ProfileID>DIAN 2.1</cbc:ProfileID>
+  <cbc:ProfileExecutionID>1</cbc:ProfileExecutionID>
+  <cbc:ID>70600996</cbc:ID>
+  <cbc:UUID schemeName="CUDE-SHA384">bee272d6d773c4d96dd45d754734292c557786c7ecf9685aa6da8a8d24a2b7fa1a3010a410baacf9d4aafcbfab1b7054</cbc:UUID>
+  <cbc:IssueDate>2021-01-01</cbc:IssueDate>
+  <cbc:IssueTime>23:01:00-05:00</cbc:IssueTime>
+  <cac:SenderParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>Unidad Especial Dirección de Impuestos y Aduanas Nacionales</cbc:RegistrationName>
+      <cbc:CompanyID schemeID="4" schemeName="1">800197268</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:SenderParty>
+  <cac:ReceiverParty>
+    <cac:PartyTaxScheme>
+      <cbc:RegistrationName>COOPERATIVA MULTIACTIVA DE SERVICIOS SOLIDARIOS COPSERVIR LTDA</cbc:RegistrationName>
+      <cbc:CompanyID schemeID="1" schemeName="31">830011670</cbc:CompanyID>
+      <cac:TaxScheme>
+        <cbc:ID>01</cbc:ID>
+        <cbc:Name>IVA</cbc:Name>
+      </cac:TaxScheme>
+    </cac:PartyTaxScheme>
+  </cac:ReceiverParty>
+  <cac:DocumentResponse>
+    <cac:Response>
+      <cbc:ResponseCode>02</cbc:ResponseCode>
+      <cbc:Description>Documento validado por la DIAN</cbc:Description>
+    </cac:Response>
+    <cac:DocumentReference>
+      <cbc:ID>2T29250</cbc:ID>
+      <cbc:UUID schemeName="CUFE-SHA384">47410834ac37ab898c6756cecd9d0f218ae68189ad9cea926f7077a68aa3ea8de3012fded1226c73e3c47041c69890d4</cbc:UUID>
+    </cac:DocumentReference>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>1</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>0000</cbc:ResponseCode>
+        <cbc:Description>0</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>2</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAJ50</cbc:ResponseCode>
+        <cbc:Description>El prefijo debe corresponder  al código de la sucursal de este punto de facturación</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>3</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAV02a</cbc:ResponseCode>
+        <cbc:Description>Más de un grupo conteniendo el elemento /de:Invoice/de:InvoiceLine/cbc:ID con la misma información o no existe ningún valor.</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>4</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAK45</cbc:ResponseCode>
+        <cbc:Description>No informado el literal “195”</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>5</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAB10a</cbc:ResponseCode>
+        <cbc:Description>El prefijo de numeración no es igual al código de la sucursal correspondiente a este punto de facturación</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>6</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAK46</cbc:ResponseCode>
+        <cbc:Description>No informado el literal “CO, DIAN (Dirección de Impuestos y Aduanas Nacionales)</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>7</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAK57</cbc:ResponseCode>
+        <cbc:Description>Estructura código no valida</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+    <cac:LineResponse>
+      <cac:LineReference>
+        <cbc:LineID>8</cbc:LineID>
+      </cac:LineReference>
+      <cac:Response>
+        <cbc:ResponseCode>FAV02b</cbc:ResponseCode>
+        <cbc:Description>Los números de línea de factura utilizados en los diferentes grupos no son consecutivos, empezando con “1”</cbc:Description>
+      </cac:Response>
+    </cac:LineResponse>
+  </cac:DocumentResponse>
+</ApplicationResponse>]]></cbc:Description>
+                </cac:ExternalReference>
+            </cac:Attachment>
+            <cac:ResultOfVerification>
+                <cbc:ValidatorID>Unidad Especial Dirección de Impuestos y Aduanas Nacionales</cbc:ValidatorID>
+                <cbc:ValidationResultCode>02</cbc:ValidationResultCode>
+                <cbc:ValidationDate>2021-01-01</cbc:ValidationDate>
+                <cbc:ValidationTime>23:01:00-05:00</cbc:ValidationTime>
+            </cac:ResultOfVerification>
+        </cac:DocumentReference>
+    </cac:ParentDocumentLineReference>
+</AttachedDocument>

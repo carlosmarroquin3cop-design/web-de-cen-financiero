@@ -147,9 +147,14 @@ def _ejecutar_modulo(rango_meses, modulo):
         )
         
         # Ejecutar el script Python
+        env = os.environ.copy()
+        env["CEN_RANGO_MESES"] = rango_meses
+        env["CEN_MODULO"] = modulo
+
         resultado = subprocess.run(
             [sys.executable, ruta_main],
             cwd=os.path.join(os.path.dirname(__file__), modulo),
+            env=env,
             capture_output=True,
             text=True,
             timeout=3600,  # Timeout de 1 hora

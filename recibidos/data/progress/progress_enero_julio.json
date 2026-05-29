@@ -1,0 +1,15 @@
+{
+    "Ultima_ejecucion": "2026-05-29T08:42:24.201661",
+    "fechas_procesadas": {
+        "01/01/2021": {
+            "completed": true,
+            "timestamp": "2026-05-29T08:44:09.349340",
+            "last_page": 1,
+            "last_id": 1,
+            "processed_ids": [
+                "pagina1-fila1"
+            ]
+        }
+    },
+    "current_date": "02/01/2021"
+}

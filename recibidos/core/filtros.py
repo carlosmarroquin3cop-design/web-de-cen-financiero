@@ -70,7 +70,6 @@ def filtros_comprobantes(driver):
     try:
         # Obtener tipo de servicio desde configuración global
         tipo_servicio = _CONFIG_MODULO.get('tipo_servicio', 'RECEPCION')
-        id_box = _CONFIG_MODULO.get('id_box', 'box-RECEPCION')
         
         dropdown_service = WebDriverWait(driver, 15).until (EC.presence_of_element_located((By.ID, 'typeService')))
         Select(dropdown_service).select_by_value(tipo_servicio)
@@ -86,20 +85,41 @@ def filtros_comprobantes(driver):
         logging.info("Filtro Tipo de consulta aplicado exitosamente....")
         time.sleep(1)
 
-        filtro_recibos = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, f'//*[@id="{id_box}"]/div[1]/div[2]/div/button')))
-        driver.execute_script("arguments[0].click();", filtro_recibos)
-        time.sleep(1)
-
-        opcion = WebDriverWait(driver, 10).until(EC.element_to_be_clickable((By.XPATH, f'//*[@id="{id_box}"]/div[1]/div[2]/div/div/div/div/button[1]')))
-        driver.execute_script("arguments[0].click();", opcion)
-
-        logging.info("Recibos seleccionados correctamente...")
-
         return True
 
     except Exception as e:
         logging.error(f"No se pudo seleccionar los filtros...: {e}")
         return False
+
+
+def seleccionar_tipo_documento(driver, indice):
+    id_box = _CONFIG_MODULO.get('id_box', 'box-RECEPCION')
+    boton = WebDriverWait(driver, 10).until(
+        EC.element_to_be_clickable((By.XPATH, f'//*[@id="{id_box}"]/div[1]/div[2]/div/button'))
+    )
+    driver.execute_script("arguments[0].click();", boton)
+    time.sleep(1)
+
+    xpaths = [
+        f'//*[@id="{id_box}"]/div[1]/div[2]/div/div/div/div/button[{indice}]',
+        f'//*[@id="{id_box}"]/div[1]/div[2]/div/div/ul/li[{indice}]/a/span[1]',
+    ]
+    for xpath in xpaths:
+        try:
+            opcion = WebDriverWait(driver, 5).until(EC.element_to_be_clickable((By.XPATH, xpath)))
+            driver.execute_script("arguments[0].click();", opcion)
+            logging.info(f"Tipo de documento {indice} seleccionado")
+            time.sleep(1)
+            return True
+        except Exception:
+            continue
+
+    logging.error(f"No se pudo seleccionar tipo de documento {indice}")
+    return False
+
+
+def desmarcar_tipo_documento(driver, indice):
+    return seleccionar_tipo_documento(driver, indice)
 
 def _filtrar_fechas_legacy(driver, fecha):
     try:
@@ -273,6 +293,21 @@ def boton_buscar(driver):
         logging.error(f"✗ Error clickeando botón 'Realizar búsqueda': {e}")
         return False
         
+
+
+def boton_contar(driver):
+    try:
+        boton = WebDriverWait(driver, 15).until(
+            EC.element_to_be_clickable((By.ID, "btn_count_documents"))
+        )
+        driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", boton)
+        boton.click()
+        logging.info("Conteo de documentos ejecutado")
+        time.sleep(5)
+        return True
+    except Exception as e:
+        logging.warning(f"No se pudo ejecutar conteo de documentos: {e}")
+        return False
 
 
 # def boton_contar(driver):

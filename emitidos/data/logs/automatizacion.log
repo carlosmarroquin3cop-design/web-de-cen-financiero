@@ -22520,3 +22520,372 @@ Stacktrace:
 2026-05-28 16:18:38,479 - ERROR - Fecha no valida para descargar 01/09/2021: name 'fecha' is not defined
 2026-05-28 16:18:38,479 - ERROR - No se pudo preparar la busqueda para 01/09/2021. Saltando al siguiente dia.
 2026-05-28 16:18:38,479 - INFO - Proceso Finalizado
+2026-05-29 09:04:35,205 - INFO - Archivo progress.json no existe, creando nuevo
+2026-05-29 09:04:35,211 - INFO - ====== WebDriver manager ======
+2026-05-29 09:04:36,815 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 09:04:37,682 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 09:04:38,445 - INFO - Driver [C:\Users\cmarroquin\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-29 09:04:40,547 - INFO - Chrome configurado para descargar en: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos
+2026-05-29 09:04:40,565 - INFO - Iniciando carga de la pagina...
+2026-05-29 09:04:54,463 - INFO - Click en Entrar ejecutado.
+2026-05-29 09:04:54,482 - INFO - Dashboard detectado despues del login.
+2026-05-29 09:04:59,483 - INFO - Intentando acceder a los menús de Comprobantes...
+2026-05-29 09:05:14,599 - ERROR - Error durante el logeo: Message: 
+
+2026-05-29 09:05:14,600 - ERROR - No se pudo completar el login. abierto.
+2026-05-29 09:05:14,600 - INFO - Proceso Finalizado
+2026-05-29 09:07:08,466 - INFO - ====== WebDriver manager ======
+2026-05-29 09:07:09,867 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 09:07:10,687 - INFO - Get LATEST chromedriver version for google-chrome
+2026-05-29 09:07:11,509 - INFO - Driver [C:\Users\cmarroquin\.wdm\drivers\chromedriver\win64\148.0.7778.178\chromedriver-win32/chromedriver.exe] found in cache
+2026-05-29 09:07:13,284 - INFO - Chrome configurado para descargar en: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos
+2026-05-29 09:07:13,291 - INFO - Iniciando carga de la pagina...
+2026-05-29 09:07:27,183 - WARNING - No se pudo completar el formulario de login (quizás ya estás dentro): Message: stale element reference: stale element not found
+  (Session info: chrome=148.0.7778.179); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7cb593+105d3]
+	chromedriver!GetHandleVerifier [0x7cb6c4+10704]
+	chromedriver!(No symbol) [0x5d1ea0]
+	chromedriver!(No symbol) [0x5e43f2]
+	chromedriver!(No symbol) [0x5e34bc]
+	chromedriver!(No symbol) [0x5d93d9]
+	chromedriver!(No symbol) [0x5d7862]
+	chromedriver!(No symbol) [0x5dad4a]
+	chromedriver!(No symbol) [0x5dadd8]
+	chromedriver!(No symbol) [0x61cf52]
+	chromedriver!(No symbol) [0x6122ef]
+	chromedriver!(No symbol) [0x63d77c]
+	chromedriver!(No symbol) [0x611da4]
+	chromedriver!(No symbol) [0x63d944]
+	chromedriver!(No symbol) [0x65a936]
+	chromedriver!(No symbol) [0x63d516]
+	chromedriver!(No symbol) [0x6108e9]
+	chromedriver!(No symbol) [0x6116a4]
+	chromedriver!GetHandleVerifier [0xa53014+298054]
+	chromedriver!GetHandleVerifier [0xa4e603+293643]
+	chromedriver!GetHandleVerifier [0xa6ea05+2b3a45]
+	chromedriver!GetHandleVerifier [0x7e54e8+2a528]
+	chromedriver!GetHandleVerifier [0x7ecd1d+31d5d]
+	chromedriver!GetHandleVerifier [0x7d3e68+18ea8]
+	chromedriver!GetHandleVerifier [0x7d4015+19055]
+	chromedriver!GetHandleVerifier [0x7bd65f+269f]
+	KERNEL32!BaseThreadInitThunk [0x769e5d49+19]
+	ntdll!RtlInitializeExceptionChain [0x77c1d83b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x77c1d7c1+231]
+
+2026-05-29 09:07:27,184 - INFO - Intentando acceder a los menús de Comprobantes...
+2026-05-29 09:07:29,142 - INFO - Navegación a la sección de historicos exitosa.
+2026-05-29 09:07:29,143 - INFO - Inicio de sesion exitoso..
+2026-05-29 09:07:29,319 - INFO - Filtro de EMISION aplicado...
+2026-05-29 09:07:30,410 - INFO - Filtro Tipo de consulta aplicado exitosamente....
+2026-05-29 09:07:31,413 - INFO - Iniciando proceso para fecha 01/01/2021
+2026-05-29 09:07:31,530 - INFO - Calendario dateFrom abierto
+2026-05-29 09:07:33,692 - INFO - Anio detectado: 2023
+2026-05-29 09:07:37,187 - INFO - dateFrom listo para 01/01/2021
+2026-05-29 09:07:37,348 - INFO - Calendario dateEnd abierto
+2026-05-29 09:07:38,393 - INFO - Mes actual detectado: Abril 2021
+2026-05-29 09:07:39,725 - INFO - Mes actual detectado: Marzo 2021
+2026-05-29 09:07:41,044 - INFO - Mes actual detectado: Febrero 2021
+2026-05-29 09:07:42,368 - INFO - Mes actual detectado: Enero 2021
+2026-05-29 09:07:42,368 - INFO - Mes Enero detectado
+2026-05-29 09:07:42,473 - INFO - dateEnd listo para 01/01/2021
+2026-05-29 09:07:50,571 - INFO - Tipo de documento 1 seleccionado
+2026-05-29 09:07:51,572 - INFO - Buscando botón 'Realizar búsqueda'...
+2026-05-29 09:07:52,741 - INFO - ✓ Botón 'Realizar búsqueda' clickeado exitosamente
+2026-05-29 09:07:55,764 - INFO - ✓ Datos cargados - Tabla lista para procesar
+2026-05-29 09:07:57,986 - INFO - Conteo de documentos ejecutado
+2026-05-29 09:08:02,987 - INFO - Iniciando procesamiento de pagina 1 para 01/01/2021
+2026-05-29 09:08:03,010 - INFO - Filas detectadas en pagina 1: 100. Procesando hasta fila 100.
+2026-05-29 09:08:03,011 - INFO - Iniciando descarga para fila 1
+2026-05-29 09:08:08,241 - INFO - Boton de descarga encontrado en fila 1
+2026-05-29 09:08:08,963 - INFO - Boton de pdf encontrado
+2026-05-29 09:08:09,690 - INFO - Boton de excel encontrado
+2026-05-29 09:08:13,807 - INFO - Boton de continuar encontrado
+2026-05-29 09:08:13,923 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:08:18,923 - INFO - Fila 1 procesada correctamente
+2026-05-29 09:08:21,787 - INFO - Archivo movido y renombrado: ad08300116700272184900101171919128.pdf -> 2K79533.pdf
+2026-05-29 09:08:21,788 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2K79533.pdf
+2026-05-29 09:08:21,790 - INFO - Archivo movido y renombrado: ad08300116700272184900101171919128.xml -> 2K79533.xml
+2026-05-29 09:08:21,790 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2K79533.xml
+2026-05-29 09:08:25,625 - INFO - Conectado a Google Sheet correctamente
+2026-05-29 09:08:26,347 - INFO - Fila añadida a Google Sheets en rango A1648:M1648
+2026-05-29 09:08:27,350 - INFO - Iniciando descarga para fila 2
+2026-05-29 09:08:32,544 - INFO - Boton de descarga encontrado en fila 2
+2026-05-29 09:08:33,294 - INFO - Boton de pdf encontrado
+2026-05-29 09:08:34,023 - INFO - Boton de excel encontrado
+2026-05-29 09:08:38,130 - INFO - Boton de continuar encontrado
+2026-05-29 09:08:38,372 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:08:43,373 - INFO - Fila 2 procesada correctamente
+2026-05-29 09:08:45,380 - INFO - Archivo movido y renombrado: ad08300116700272142090101155829639.pdf -> 3809121.pdf
+2026-05-29 09:08:45,380 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\3809121.pdf
+2026-05-29 09:08:45,382 - INFO - Archivo movido y renombrado: ad08300116700272142090101155829639.xml -> 3809121.xml
+2026-05-29 09:08:45,382 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\3809121.xml
+2026-05-29 09:08:46,490 - INFO - Fila añadida a Google Sheets en rango A1649:M1649
+2026-05-29 09:08:47,493 - INFO - Iniciando descarga para fila 3
+2026-05-29 09:08:52,704 - INFO - Boton de descarga encontrado en fila 3
+2026-05-29 09:08:53,506 - INFO - Boton de pdf encontrado
+2026-05-29 09:08:54,232 - INFO - Boton de excel encontrado
+2026-05-29 09:08:58,337 - INFO - Boton de continuar encontrado
+2026-05-29 09:08:58,505 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:09:03,505 - INFO - Fila 3 procesada correctamente
+2026-05-29 09:09:06,255 - INFO - Archivo movido y renombrado: ad08300116700272135650101225359764.pdf -> 3A79970.pdf
+2026-05-29 09:09:06,256 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\3A79970.pdf
+2026-05-29 09:09:06,257 - INFO - Archivo movido y renombrado: ad08300116700272135650101225359764.xml -> 3A79970.xml
+2026-05-29 09:09:06,258 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\3A79970.xml
+2026-05-29 09:09:07,179 - INFO - Fila añadida a Google Sheets en rango A1650:M1650
+2026-05-29 09:09:08,182 - INFO - Iniciando descarga para fila 4
+2026-05-29 09:09:13,450 - INFO - Boton de descarga encontrado en fila 4
+2026-05-29 09:09:14,196 - INFO - Boton de pdf encontrado
+2026-05-29 09:09:14,922 - INFO - Boton de excel encontrado
+2026-05-29 09:09:19,048 - INFO - Boton de continuar encontrado
+2026-05-29 09:09:19,161 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:09:24,162 - INFO - Fila 4 procesada correctamente
+2026-05-29 09:09:26,166 - INFO - Archivo movido y renombrado: ad08300116700272183790101220550467.pdf -> 4A19665.pdf
+2026-05-29 09:09:26,166 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\4A19665.pdf
+2026-05-29 09:09:26,168 - INFO - Archivo movido y renombrado: ad08300116700272183790101220550467.xml -> 4A19665.xml
+2026-05-29 09:09:26,168 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\4A19665.xml
+2026-05-29 09:09:27,228 - INFO - Fila añadida a Google Sheets en rango A1651:M1651
+2026-05-29 09:09:28,231 - INFO - Iniciando descarga para fila 5
+2026-05-29 09:09:33,431 - INFO - Boton de descarga encontrado en fila 5
+2026-05-29 09:09:34,138 - INFO - Boton de pdf encontrado
+2026-05-29 09:09:34,860 - INFO - Boton de excel encontrado
+2026-05-29 09:09:38,975 - INFO - Boton de continuar encontrado
+2026-05-29 09:09:39,084 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:09:44,084 - INFO - Fila 5 procesada correctamente
+2026-05-29 09:09:46,089 - INFO - Archivo movido y renombrado: ad08300116700272197960101220017392.pdf -> 49891129.pdf
+2026-05-29 09:09:46,089 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\49891129.pdf
+2026-05-29 09:09:46,091 - INFO - Archivo movido y renombrado: ad08300116700272197960101220017392.xml -> 49891129.xml
+2026-05-29 09:09:46,091 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\49891129.xml
+2026-05-29 09:09:47,060 - INFO - Fila añadida a Google Sheets en rango A1652:M1652
+2026-05-29 09:09:48,064 - INFO - Iniciando descarga para fila 6
+2026-05-29 09:09:53,310 - INFO - Boton de descarga encontrado en fila 6
+2026-05-29 09:09:54,017 - INFO - Boton de pdf encontrado
+2026-05-29 09:09:54,727 - INFO - Boton de excel encontrado
+2026-05-29 09:09:58,825 - INFO - Boton de continuar encontrado
+2026-05-29 09:09:58,933 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:10:03,933 - INFO - Fila 6 procesada correctamente
+2026-05-29 09:10:05,938 - INFO - Archivo movido y renombrado: ad08300116700272175230101215955415.pdf -> 4459441.pdf
+2026-05-29 09:10:05,938 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\4459441.pdf
+2026-05-29 09:10:05,940 - INFO - Archivo movido y renombrado: ad08300116700272175230101215955415.xml -> 4459441.xml
+2026-05-29 09:10:05,940 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\4459441.xml
+2026-05-29 09:10:06,883 - INFO - Fila añadida a Google Sheets en rango A1653:M1653
+2026-05-29 09:10:07,887 - INFO - Iniciando descarga para fila 7
+2026-05-29 09:10:13,118 - INFO - Boton de descarga encontrado en fila 7
+2026-05-29 09:10:13,819 - INFO - Boton de pdf encontrado
+2026-05-29 09:10:14,537 - INFO - Boton de excel encontrado
+2026-05-29 09:10:18,640 - INFO - Boton de continuar encontrado
+2026-05-29 09:10:18,748 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:10:23,748 - INFO - Fila 7 procesada correctamente
+2026-05-29 09:10:25,754 - INFO - Archivo movido y renombrado: ad08300116700272132740101214719937.pdf -> 4229444.pdf
+2026-05-29 09:10:25,754 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\4229444.pdf
+2026-05-29 09:10:25,756 - INFO - Archivo movido y renombrado: ad08300116700272132740101214719937.xml -> 4229444.xml
+2026-05-29 09:10:25,756 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\4229444.xml
+2026-05-29 09:10:26,828 - INFO - Fila añadida a Google Sheets en rango A1654:M1654
+2026-05-29 09:10:27,831 - INFO - Iniciando descarga para fila 8
+2026-05-29 09:10:33,044 - INFO - Boton de descarga encontrado en fila 8
+2026-05-29 09:10:33,751 - INFO - Boton de pdf encontrado
+2026-05-29 09:10:34,480 - INFO - Boton de excel encontrado
+2026-05-29 09:10:38,579 - INFO - Boton de continuar encontrado
+2026-05-29 09:10:38,679 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:10:43,680 - INFO - Fila 8 procesada correctamente
+2026-05-29 09:10:45,684 - INFO - Archivo movido y renombrado: ad08300116700272199450101235634441.pdf -> 4219858.pdf
+2026-05-29 09:10:45,685 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\4219858.pdf
+2026-05-29 09:10:45,686 - INFO - Archivo movido y renombrado: ad08300116700272199450101235634441.xml -> 4219858.xml
+2026-05-29 09:10:45,686 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\4219858.xml
+2026-05-29 09:10:46,704 - INFO - Fila añadida a Google Sheets en rango A1655:M1655
+2026-05-29 09:10:47,707 - INFO - Iniciando descarga para fila 9
+2026-05-29 09:10:52,963 - INFO - Boton de descarga encontrado en fila 9
+2026-05-29 09:10:53,676 - INFO - Boton de pdf encontrado
+2026-05-29 09:10:54,412 - INFO - Boton de excel encontrado
+2026-05-29 09:10:58,513 - INFO - Boton de continuar encontrado
+2026-05-29 09:10:58,626 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:11:03,626 - INFO - Fila 9 procesada correctamente
+2026-05-29 09:11:05,631 - INFO - Archivo movido y renombrado: ad08300116700272140080101235540476.pdf -> 1I89745.pdf
+2026-05-29 09:11:05,631 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\1I89745.pdf
+2026-05-29 09:11:05,633 - INFO - Archivo movido y renombrado: ad08300116700272140080101235540476.xml -> 1I89745.xml
+2026-05-29 09:11:05,633 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\1I89745.xml
+2026-05-29 09:11:06,736 - INFO - Fila añadida a Google Sheets en rango A1656:M1656
+2026-05-29 09:11:07,739 - INFO - Iniciando descarga para fila 10
+2026-05-29 09:11:12,956 - INFO - Boton de descarga encontrado en fila 10
+2026-05-29 09:11:13,675 - INFO - Boton de pdf encontrado
+2026-05-29 09:11:14,400 - INFO - Boton de excel encontrado
+2026-05-29 09:11:18,513 - INFO - Boton de continuar encontrado
+2026-05-29 09:11:18,638 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:11:23,639 - INFO - Fila 10 procesada correctamente
+2026-05-29 09:11:26,380 - INFO - Archivo movido y renombrado: ad08300116700272138990101232510585.pdf -> 1I89744.pdf
+2026-05-29 09:11:26,380 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\1I89744.pdf
+2026-05-29 09:11:26,382 - INFO - Archivo movido y renombrado: ad08300116700272138990101232510585.xml -> 1I89744.xml
+2026-05-29 09:11:26,383 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\1I89744.xml
+2026-05-29 09:11:27,382 - INFO - Fila añadida a Google Sheets en rango A1657:M1657
+2026-05-29 09:11:28,385 - INFO - Iniciando descarga para fila 11
+2026-05-29 09:11:33,589 - INFO - Boton de descarga encontrado en fila 11
+2026-05-29 09:11:34,312 - INFO - Boton de pdf encontrado
+2026-05-29 09:11:35,047 - INFO - Boton de excel encontrado
+2026-05-29 09:11:39,158 - INFO - Boton de continuar encontrado
+2026-05-29 09:11:39,277 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:11:44,278 - INFO - Fila 11 procesada correctamente
+2026-05-29 09:11:46,282 - INFO - Archivo movido y renombrado: ad08300116700272181590101234151956.pdf -> 1C29639.pdf
+2026-05-29 09:11:46,282 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\1C29639.pdf
+2026-05-29 09:11:46,284 - INFO - Archivo movido y renombrado: ad08300116700272181590101234151956.xml -> 1C29639.xml
+2026-05-29 09:11:46,284 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\1C29639.xml
+2026-05-29 09:11:47,298 - INFO - Fila añadida a Google Sheets en rango A1658:M1658
+2026-05-29 09:11:48,301 - INFO - Iniciando descarga para fila 12
+2026-05-29 09:11:53,559 - INFO - Boton de descarga encontrado en fila 12
+2026-05-29 09:11:54,280 - INFO - Boton de pdf encontrado
+2026-05-29 09:11:55,001 - INFO - Boton de excel encontrado
+2026-05-29 09:11:59,123 - INFO - Boton de continuar encontrado
+2026-05-29 09:11:59,246 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:12:04,246 - INFO - Fila 12 procesada correctamente
+2026-05-29 09:12:06,251 - INFO - Archivo movido y renombrado: ad08300116700272154400101232201229.pdf -> 2D89536.pdf
+2026-05-29 09:12:06,251 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2D89536.pdf
+2026-05-29 09:12:06,253 - INFO - Archivo movido y renombrado: ad08300116700272154400101232201229.xml -> 2D89536.xml
+2026-05-29 09:12:06,253 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2D89536.xml
+2026-05-29 09:12:07,338 - INFO - Fila añadida a Google Sheets en rango A1659:M1659
+2026-05-29 09:12:08,341 - INFO - Iniciando descarga para fila 13
+2026-05-29 09:12:13,567 - INFO - Boton de descarga encontrado en fila 13
+2026-05-29 09:12:14,289 - INFO - Boton de pdf encontrado
+2026-05-29 09:12:15,001 - INFO - Boton de excel encontrado
+2026-05-29 09:12:19,144 - INFO - Boton de continuar encontrado
+2026-05-29 09:12:19,270 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:12:24,271 - INFO - Fila 13 procesada correctamente
+2026-05-29 09:12:27,052 - INFO - Archivo movido y renombrado: ad08300116700272143320101234016671.pdf -> 4289351.pdf
+2026-05-29 09:12:27,052 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\4289351.pdf
+2026-05-29 09:12:27,054 - INFO - Archivo movido y renombrado: ad08300116700272143320101234016671.xml -> 4289351.xml
+2026-05-29 09:12:27,054 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\4289351.xml
+2026-05-29 09:12:28,130 - INFO - Fila añadida a Google Sheets en rango A1660:M1660
+2026-05-29 09:12:29,134 - INFO - Iniciando descarga para fila 14
+2026-05-29 09:12:34,328 - INFO - Boton de descarga encontrado en fila 14
+2026-05-29 09:12:35,039 - INFO - Boton de pdf encontrado
+2026-05-29 09:12:35,745 - INFO - Boton de excel encontrado
+2026-05-29 09:12:39,852 - INFO - Boton de continuar encontrado
+2026-05-29 09:12:39,958 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:12:44,958 - INFO - Fila 14 procesada correctamente
+2026-05-29 09:12:46,963 - INFO - Archivo movido y renombrado: ad08300116700272142840101233520934.pdf -> 2A39237.pdf
+2026-05-29 09:12:46,963 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2A39237.pdf
+2026-05-29 09:12:46,964 - INFO - Archivo movido y renombrado: ad08300116700272142840101233520934.xml -> 2A39237.xml
+2026-05-29 09:12:46,965 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2A39237.xml
+2026-05-29 09:12:48,008 - INFO - Fila añadida a Google Sheets en rango A1661:M1661
+2026-05-29 09:12:49,011 - INFO - Iniciando descarga para fila 15
+2026-05-29 09:12:54,193 - INFO - Boton de descarga encontrado en fila 15
+2026-05-29 09:12:54,898 - INFO - Boton de pdf encontrado
+2026-05-29 09:12:55,614 - INFO - Boton de excel encontrado
+2026-05-29 09:12:59,713 - INFO - Boton de continuar encontrado
+2026-05-29 09:12:59,822 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:13:04,823 - INFO - Fila 15 procesada correctamente
+2026-05-29 09:13:06,827 - INFO - Archivo movido y renombrado: ad083001167002721840101233356539.pdf -> 2939547.pdf
+2026-05-29 09:13:06,828 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2939547.pdf
+2026-05-29 09:13:06,830 - INFO - Archivo movido y renombrado: ad083001167002721840101233356539.xml -> 2939547.xml
+2026-05-29 09:13:06,830 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2939547.xml
+2026-05-29 09:13:07,884 - INFO - Fila añadida a Google Sheets en rango A1662:M1662
+2026-05-29 09:13:08,887 - INFO - Iniciando descarga para fila 16
+2026-05-29 09:13:14,081 - INFO - Boton de descarga encontrado en fila 16
+2026-05-29 09:13:14,824 - INFO - Boton de pdf encontrado
+2026-05-29 09:13:15,530 - INFO - Boton de excel encontrado
+2026-05-29 09:13:19,662 - INFO - Boton de continuar encontrado
+2026-05-29 09:13:19,764 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:13:24,765 - INFO - Fila 16 procesada correctamente
+2026-05-29 09:13:26,768 - INFO - Archivo movido y renombrado: ad08300116700272154330101232846861.pdf -> 2H991042.pdf
+2026-05-29 09:13:26,769 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2H991042.pdf
+2026-05-29 09:13:26,770 - INFO - Archivo movido y renombrado: ad08300116700272154330101232846861.xml -> 2H991042.xml
+2026-05-29 09:13:26,770 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2H991042.xml
+2026-05-29 09:13:28,719 - INFO - Fila añadida a Google Sheets en rango A1663:M1663
+2026-05-29 09:13:29,722 - INFO - Iniciando descarga para fila 17
+2026-05-29 09:13:34,972 - INFO - Boton de descarga encontrado en fila 17
+2026-05-29 09:13:35,682 - INFO - Boton de pdf encontrado
+2026-05-29 09:13:36,379 - INFO - Boton de excel encontrado
+2026-05-29 09:13:40,501 - INFO - Boton de continuar encontrado
+2026-05-29 09:13:40,611 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:13:45,611 - INFO - Fila 17 procesada correctamente
+2026-05-29 09:13:47,615 - INFO - Archivo movido y renombrado: ad08300116700272113680101232842175.pdf -> 3599907.pdf
+2026-05-29 09:13:47,615 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\3599907.pdf
+2026-05-29 09:13:47,616 - INFO - Archivo movido y renombrado: ad08300116700272113680101232842175.xml -> 3599907.xml
+2026-05-29 09:13:47,616 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\3599907.xml
+2026-05-29 09:13:48,642 - INFO - Fila añadida a Google Sheets en rango A1664:M1664
+2026-05-29 09:13:49,644 - INFO - Iniciando descarga para fila 18
+2026-05-29 09:13:54,870 - INFO - Boton de descarga encontrado en fila 18
+2026-05-29 09:13:55,584 - INFO - Boton de pdf encontrado
+2026-05-29 09:13:56,296 - INFO - Boton de excel encontrado
+2026-05-29 09:14:00,520 - INFO - Boton de continuar encontrado
+2026-05-29 09:14:00,651 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:14:05,652 - INFO - Fila 18 procesada correctamente
+2026-05-29 09:14:07,658 - INFO - Archivo movido y renombrado: ad08300116700272195820101231219976.pdf -> 19091143.pdf
+2026-05-29 09:14:07,658 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\19091143.pdf
+2026-05-29 09:14:07,660 - INFO - Archivo movido y renombrado: ad08300116700272195820101231219976.xml -> 19091143.xml
+2026-05-29 09:14:07,661 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\19091143.xml
+2026-05-29 09:14:08,765 - INFO - Fila añadida a Google Sheets en rango A1665:M1665
+2026-05-29 09:14:09,768 - INFO - Iniciando descarga para fila 19
+2026-05-29 09:14:15,015 - INFO - Boton de descarga encontrado en fila 19
+2026-05-29 09:14:15,730 - INFO - Boton de pdf encontrado
+2026-05-29 09:14:16,436 - INFO - Boton de excel encontrado
+2026-05-29 09:14:20,540 - INFO - Boton de continuar encontrado
+2026-05-29 09:14:20,656 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:14:25,657 - INFO - Fila 19 procesada correctamente
+2026-05-29 09:14:27,662 - INFO - Archivo movido y renombrado: ad08300116700272174570101232020119.pdf -> 3B19283.pdf
+2026-05-29 09:14:27,663 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\3B19283.pdf
+2026-05-29 09:14:27,665 - INFO - Archivo movido y renombrado: ad08300116700272174570101232020119.xml -> 3B19283.xml
+2026-05-29 09:14:27,665 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\3B19283.xml
+2026-05-29 09:14:29,755 - INFO - Fila añadida a Google Sheets en rango A1666:M1666
+2026-05-29 09:14:30,759 - INFO - Iniciando descarga para fila 20
+2026-05-29 09:14:35,953 - INFO - Boton de descarga encontrado en fila 20
+2026-05-29 09:14:36,674 - INFO - Boton de pdf encontrado
+2026-05-29 09:14:37,404 - INFO - Boton de excel encontrado
+2026-05-29 09:14:41,518 - INFO - Boton de continuar encontrado
+2026-05-29 09:14:41,657 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:14:46,658 - INFO - Fila 20 procesada correctamente
+2026-05-29 09:14:49,388 - INFO - Archivo movido y renombrado: ad08300116700272130360101232013419.pdf -> 2179453.pdf
+2026-05-29 09:14:49,388 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2179453.pdf
+2026-05-29 09:14:49,390 - INFO - Archivo movido y renombrado: ad08300116700272130360101232013419.xml -> 2179453.xml
+2026-05-29 09:14:49,391 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2179453.xml
+2026-05-29 09:14:50,464 - INFO - Fila añadida a Google Sheets en rango A1667:M1667
+2026-05-29 09:14:51,467 - INFO - Iniciando descarga para fila 21
+2026-05-29 09:14:56,683 - INFO - Boton de descarga encontrado en fila 21
+2026-05-29 09:14:57,418 - INFO - Boton de pdf encontrado
+2026-05-29 09:14:58,127 - INFO - Boton de excel encontrado
+2026-05-29 09:15:02,234 - INFO - Boton de continuar encontrado
+2026-05-29 09:15:02,342 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:15:07,343 - INFO - Fila 21 procesada correctamente
+2026-05-29 09:15:10,127 - INFO - Archivo movido y renombrado: ad08300116700272129490101231620387.pdf -> 9419501.pdf
+2026-05-29 09:15:10,128 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\9419501.pdf
+2026-05-29 09:15:10,129 - INFO - Archivo movido y renombrado: ad08300116700272129490101231620387.xml -> 9419501.xml
+2026-05-29 09:15:10,130 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\9419501.xml
+2026-05-29 09:15:11,122 - INFO - Fila añadida a Google Sheets en rango A1668:M1668
+2026-05-29 09:15:12,125 - INFO - Iniciando descarga para fila 22
+2026-05-29 09:15:17,451 - INFO - Boton de descarga encontrado en fila 22
+2026-05-29 09:15:18,161 - INFO - Boton de pdf encontrado
+2026-05-29 09:15:18,870 - INFO - Boton de excel encontrado
+2026-05-29 09:15:22,988 - INFO - Boton de continuar encontrado
+2026-05-29 09:15:23,119 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:15:28,120 - INFO - Fila 22 procesada correctamente
+2026-05-29 09:15:30,126 - INFO - Archivo movido y renombrado: ad08300116700272181020101230058418.pdf -> 2T29250.pdf
+2026-05-29 09:15:30,126 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\2T29250.pdf
+2026-05-29 09:15:30,128 - INFO - Archivo movido y renombrado: ad08300116700272181020101230058418.xml -> 2T29250.xml
+2026-05-29 09:15:30,128 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\2T29250.xml
+2026-05-29 09:15:31,253 - INFO - Fila añadida a Google Sheets en rango A1669:M1669
+2026-05-29 09:15:32,258 - INFO - Iniciando descarga para fila 23
+2026-05-29 09:15:37,464 - INFO - Boton de descarga encontrado en fila 23
+2026-05-29 09:15:38,194 - INFO - Boton de pdf encontrado
+2026-05-29 09:15:38,914 - INFO - Boton de excel encontrado
+2026-05-29 09:15:43,031 - INFO - Boton de continuar encontrado
+2026-05-29 09:15:43,146 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:15:48,147 - INFO - Fila 23 procesada correctamente
+2026-05-29 09:15:50,905 - INFO - Archivo movido y renombrado: ad08300116700272190260101231554143.pdf -> 3719338.pdf
+2026-05-29 09:15:50,905 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\3719338.pdf
+2026-05-29 09:15:50,907 - INFO - Archivo movido y renombrado: ad08300116700272190260101231554143.xml -> 3719338.xml
+2026-05-29 09:15:50,907 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\3719338.xml
+2026-05-29 09:15:51,991 - INFO - Fila añadida a Google Sheets en rango A1670:M1670
+2026-05-29 09:15:52,994 - INFO - Iniciando descarga para fila 24
+2026-05-29 09:15:58,228 - INFO - Boton de descarga encontrado en fila 24
+2026-05-29 09:15:58,947 - INFO - Boton de pdf encontrado
+2026-05-29 09:15:59,689 - INFO - Boton de excel encontrado
+2026-05-29 09:16:03,796 - INFO - Boton de continuar encontrado
+2026-05-29 09:16:03,906 - INFO - ✓ Click en export ejecutado
+2026-05-29 09:16:08,906 - INFO - Fila 24 procesada correctamente
+2026-05-29 09:16:10,910 - INFO - Archivo movido y renombrado: ad0830011670027213300101225806776.pdf -> 1K99508.pdf
+2026-05-29 09:16:10,910 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\PDF\1K99508.pdf
+2026-05-29 09:16:10,912 - INFO - Archivo movido y renombrado: ad0830011670027213300101225806776.xml -> 1K99508.xml
+2026-05-29 09:16:10,912 - INFO - Ubicacion final: C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\descargas Emitidos\2021\Enero\01\XML\1K99508.xml
+2026-05-29 09:16:11,942 - INFO - Fila añadida a Google Sheets en rango A1671:M1671
+2026-05-29 09:16:12,945 - INFO - Iniciando descarga para fila 25
+2026-05-29 09:16:18,177 - INFO - Boton de descarga encontrado en fila 25
+2026-05-29 09:16:18,507 - CRITICAL - Error fatal inesperado: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-05-29 09:16:18,508 - INFO - Proceso Finalizado

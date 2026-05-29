@@ -225,9 +225,8 @@ def crear_estructura_carpetas(fecha):
 
         # Carpeta base para 'Comprobantes Recibidos' y ruta específica por año/mes/dia
     # Carpeta base para 'Comprobantes Recibidos' y ruta específica por año/mes/dia
-    ruta_descargas = r"C:\Users\cmarroquin\Downloads\cambiar-nombres-recibidos-EN-JUL-2021"
-    logging.debug(f"Usando ruta de descargas: {ruta_descargas}")
-    carpeta_base = os.path.join(r"C:\Users\cmarroquin\Documents\ensayo pagina web para cen financiero\emitidos\downloads", anio, nombre_mes)
+    logging.debug(f"Usando ruta de descargas: {DOWNLOADS_EMITIDOS}")
+    carpeta_base = os.path.join(DOWNLOADS_EMITIDOS, anio, nombre_mes)
     ruta_fecha = os.path.join(carpeta_base, dia)
     
     

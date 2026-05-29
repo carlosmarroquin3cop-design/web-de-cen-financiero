@@ -8,13 +8,14 @@ Cambios necesarios se hacen AQUÍ, no en cada carpeta.
 """
 
 from datetime import datetime
+import os
 
 # ============================================================================
 # 1. DEFINICIÓN DE RANGOS DE MESES PERMITIDOS
 # ============================================================================
 # Cambiar este valor a "ENERO_JULIO" o "AGOSTO_DICIEMBRE" según necesites
 
-RANGO_MESES = "AGOSTO_DICIEMBRE"  # Cambiar aquí para enero-julio
+RANGO_MESES = os.environ.get("CEN_RANGO_MESES", "AGOSTO_DICIEMBRE")
 
 # Mapeo de rangos de meses
 MESES_DISPONIBLES = {
@@ -87,6 +88,9 @@ def obtener_config_modulo(modulo_nombre):
 
 def obtener_fechas_modulo(modulo_nombre):
     """Retorna las fechas por defecto de un módulo"""
+    rango_env = os.environ.get("CEN_RANGO_MESES")
+    if rango_env:
+        return calcular_fechas_automaticas(rango_env, 2021)
     return FECHAS_DEFECTO.get(modulo_nombre, {})
 
 
